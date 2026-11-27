@@ -8,8 +8,9 @@
 <meta property="og:title" content="Nguyễn Trọng Hồng Phúc — AI Engineer">
 <meta property="og:description" content="Thị giác máy tính, NLP, AI agent và sản phẩm đang vận hành thực tế.">
 <meta property="og:image" content="https://my-cv-brown-tau.vercel.app/assets/portrait.jpg">
-<meta name="theme-color" content="#1226A8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231226A8'/%3E%3Cpath d='M5 11V5h6M21 5h6v6M27 21v6h-6M11 27H5v-6' fill='none' stroke='%23FFD60A' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="color-scheme" content="light dark">
+<script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem('color-scheme')||'light dark'}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FF4D14'/%3E%3Cpath d='M5 11V5h6M21 5h6v6M27 21v6h-6M11 27H5v-6' fill='none' stroke='%2312100D' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -30,6 +31,7 @@
       <li><a href="#ky-nang" data-en="Skills">Kỹ năng</a></li>
       <li><a href="#lien-he" data-en="Contact">Liên hệ</a></li>
     </ul>
+    <button class="theme" type="button" hidden aria-label="Chuyển giao diện sáng hoặc tối" data-en-aria-label="Toggle light or dark theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button>
     <button class="lang" type="button" hidden>EN</button>
     <a class="btn btn-small" href="Hongphuc_cv.pdf" download data-en="Download CV">Tải CV</a>
   </nav>
@@ -37,10 +39,12 @@
 
 <main id="main">
   <section class="hero" id="top">
+    <canvas class="net" aria-hidden="true"></canvas>
     <div class="wrap hero-grid">
       <div class="hero-text">
         <p class="role" data-en="AI Engineer based in Hanoi">AI Engineer tại Hà Nội</p>
         <h1><span class="line"><span>Nguyễn Trọng</span></span> <span class="line"><span>Hồng Phúc</span></span></h1>
+        <p class="focus"><span data-en="Working with">Chuyên về</span> <span class="rotor"><span style="--i:0" data-en="computer vision">thị giác máy tính</span><span style="--i:1" data-en="language models">xử lý ngôn ngữ</span><span style="--i:2" data-en="AI agents">AI agent</span><span style="--i:3" data-en="graph data">dữ liệu đồ thị</span></span></p>
         <p class="lead" data-en="I build computer vision, language and AI agent systems and put them into real operation: from data and models to backend and deployment.">Tôi phát triển hệ thống thị giác máy tính, xử lý ngôn ngữ và AI agent, rồi đưa chúng vào vận hành thực tế: từ dữ liệu, mô hình đến backend và triển khai.</p>
         <div class="actions">
           <a class="btn btn-mark" href="#san-pham" data-en="See products">Xem sản phẩm</a>
@@ -55,13 +59,18 @@
     </div>
   </section>
 
-  <section class="section" id="san-pham" aria-labelledby="h-products">
-    <div class="wrap">
-      <header class="head">
+  <div class="bands" aria-hidden="true"><div class="band band-a"><div class="roll"><span>Computer Vision</span><span>DINOv2</span><span>YOLOv8</span><span>Transformer</span><span>PhoBERT</span><span>OCR</span><span>Computer Vision</span><span>DINOv2</span><span>YOLOv8</span><span>Transformer</span><span>PhoBERT</span><span>OCR</span><span>Computer Vision</span><span>DINOv2</span><span>YOLOv8</span><span>Transformer</span><span>PhoBERT</span><span>OCR</span><span>Computer Vision</span><span>DINOv2</span><span>YOLOv8</span><span>Transformer</span><span>PhoBERT</span><span>OCR</span></div></div><div class="band band-b"><div class="roll"><span>AI Agents</span><span>FastAPI</span><span>NebulaGraph</span><span>Data Lakehouse</span><span>Docker</span><span>Production</span><span>AI Agents</span><span>FastAPI</span><span>NebulaGraph</span><span>Data Lakehouse</span><span>Docker</span><span>Production</span><span>AI Agents</span><span>FastAPI</span><span>NebulaGraph</span><span>Data Lakehouse</span><span>Docker</span><span>Production</span><span>AI Agents</span><span>FastAPI</span><span>NebulaGraph</span><span>Data Lakehouse</span><span>Docker</span><span>Production</span></div></div></div>
+
+  <section class="hscroll" id="san-pham" aria-labelledby="h-products">
+    <div class="pin">
+      <div class="wrap pin-head">
+        <header class="head">
         <h2 id="h-products" class="framed reveal" data-en="Products in the real world">Sản phẩm thực tế</h2>
         <p data-en="Systems built for specific users and real business workflows.">Hệ thống được xây cho người dùng và quy trình nghiệp vụ cụ thể.</p>
       </header>
-      
+        <p class="counter" aria-hidden="true"><b>01</b><span class="meter"><i></i></span><span>04</span></p>
+      </div>
+      <div class="track">
       <article class="product" aria-labelledby="p-tacahu">
         <div class="product-text reveal">
           <p class="status on" data-en="In production">Đang vận hành</p>
@@ -112,8 +121,11 @@
         <figure class="visual reveal live"><div class="maxv"><img src="assets/max-panel.jpg" alt="Panel thư viện thiết kế của plugin" data-en-alt="The plugin's design library panel" width="480" height="760" loading="lazy">
 <ol class="pipe"><li><b data-en="Web panel">Web panel</b><span data-en="Sends commands with ids">Gửi lệnh có định danh</span></li><li><b data-en="C# / WebView2 host">Host C# / WebView2</b><span data-en="Checks origin and allowlist">Kiểm origin và allowlist</span></li><li><b data-en="MAXScript">MAXScript</b><span data-en="Builds objects in the scene">Dựng đối tượng trong scene</span></li></ol></div></figure>
       </article>
+      </div>
     </div>
   </section>
+
+  <section class="stats" aria-label="Số liệu từ các dự án" data-en-aria-label="Figures from projects"><dl class="wrap"><div class="stat reveal"><dd><span data-count="480">480</span>+</dd><dt data-en="Commits in Tacahu Ops">Commit trong Tacahu Ops</dt></div><div class="stat reveal"><dd><span data-count="8976">8976</span></dd><dt data-en="Invoices analysed as a graph">Hoá đơn đã phân tích đồ thị</dt></div><div class="stat reveal"><dd><span data-count="2429">2429</span></dd><dt data-en="Trading cycles detected">Chu trình giao dịch phát hiện</dt></div><div class="stat reveal"><dd><span data-count="20">20</span><small>GB</small></dd><dt data-en="Text used to train PhoBERT">Văn bản huấn luyện PhoBERT</dt></div></dl></section>
 
   <section class="section section-tint" id="chuyen-mon" aria-labelledby="h-research">
     <div class="wrap">
@@ -218,6 +230,7 @@
   </div>
 </footer>
 
+<div class="reticle" aria-hidden="true"></div>
 <button class="motion-toggle" type="button" hidden>Tạm dừng chuyển động</button>
 </body>
 </html>
