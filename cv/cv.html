@@ -49,7 +49,7 @@
 
 <p class="summary">Sinh viên năm cuối ngành Trí tuệ nhân tạo (UET – ĐHQGHN) đã đưa nhiều hệ thống AI vào vận hành thật:
 AI agent điều phối quy trình cho đội design outsource của Printerval, agent so khớp ảnh trùng bằng DINOv2 chạy trên GPU của nhân viên,
-pipeline sản xuất phim hoạt hình bằng LLM + TTS + diffusion, và hệ thống phát hiện gian lận hoá đơn trên đồ thị.
+và hệ thống phát hiện gian lận hoá đơn trên đồ thị.
 Nền tảng ML vững từ các dự án tự xây Transformer, fine-tune ConvNeXt, YOLOv8/FaceNet và PhoBERT.
 Mục tiêu: AI Engineer thiết kế, triển khai và vận hành hệ thống thông minh ở môi trường production.</p>
 
@@ -65,15 +65,6 @@ Mục tiêu: AI Engineer thiết kế, triển khai và vận hành hệ thống
     <li>Bot Telegram báo việc/Fix cho designer theo template lưu DB; đọc chat QC của Printerval để lấy lý do Fix; backup định kỳ sang Google Sheets.</li>
   </ul>
   <p class="stack">FastAPI · SQLAlchemy/Alembic · PostgreSQL · Redis · Celery · Playwright · DINOv2/PyTorch · React 19 + TypeScript + Tailwind · Docker Compose · GitHub Actions · Cloudflare Tunnel</p>
-</div>
-
-<div class="item">
-  <div class="head"><h3>Mùa Không Nắng / The Sunless Age — pipeline phim hoạt hình sinh bằng AI</h3><span class="when">11/2026 – nay</span></div>
-  <p class="sub"><span class="live">Đang phát hành</span> · series dọc 9:16, 10–13 phút/tập, bản Việt và Anh, khán giả vote rẽ nhánh cuối tập</p>
-  <ul>
-    <li>LLM (Claude API) viết và dịch kịch bản theo spec cứng; giọng đọc tiếng Việt bằng <b>VieNeu-TTS</b>; nền cảnh sinh bằng diffusion <b>Z-Image-Turbo</b> (mflux, Apple Silicon); nhân vật rig SVG, dựng hình bằng HyperFrames.</li>
-    <li>Toàn bộ chạy local; Studio dashboard theo dõi tiến độ từng beat, hàng đợi sinh ảnh, chọn giọng theo vai, cache beat để tạm dừng/tiếp tục render, báo cáo token.</li>
-  </ul>
 </div>
 
 <div class="item">
@@ -98,8 +89,8 @@ Mục tiêu: AI Engineer thiết kế, triển khai và vận hành hệ thống
   <div class="head"><h3>Smart Schedule — AI Calendar</h3><span class="when">09/2026 – nay</span></div>
   <p class="sub">Đang phát triển</p>
   <ul>
-    <li>OCR thời khoá biểu (OpenCV + PaddleOCR PP-OCRv5) thành lịch lặp, luôn qua bước người dùng duyệt.</li>
-    <li>Trợ lý Qwen thao tác lịch chỉ qua tool calling; xếp lịch bằng scheduler deterministic (OR-Tools), không giao cho LLM.</li>
+    <li>OCR ảnh thời khoá biểu (OpenCV + RapidOCR) thành lịch lặp, luôn qua bước người dùng duyệt.</li>
+    <li>FastAPI + Next.js + PostgreSQL, worker Dramatiq, transactional outbox, có test; trợ lý LLM tool calling là giai đoạn kế tiếp.</li>
   </ul>
 </div>
 </div>
@@ -150,8 +141,8 @@ Mục tiêu: AI Engineer thiết kế, triển khai và vận hành hệ thống
 
 <h2>Kỹ năng</h2>
 <dl class="skills">
-  <dt>AI / ML</dt><dd>Python, PyTorch, TensorFlow, Hugging Face Transformers, DINOv2, YOLOv8, ConvNeXt, FaceNet, PhoBERT, PaddleOCR, OpenCV, scikit-learn, NumPy, Pandas</dd>
-  <dt>LLM &amp; agent</dt><dd>Claude API, Qwen, tool/function calling, thiết kế AI agent cho quy trình nghiệp vụ, TTS (VieNeu), diffusion (Z-Image-Turbo/mflux)</dd>
+  <dt>AI / ML</dt><dd>Python, PyTorch, TensorFlow, Hugging Face Transformers, DINOv2, YOLOv8, ConvNeXt, FaceNet, PhoBERT, RapidOCR, OpenCV, scikit-learn, NumPy, Pandas</dd>
+  <dt>LLM &amp; agent</dt><dd>Claude API, tool/function calling, thiết kế AI agent cho quy trình nghiệp vụ</dd>
   <dt>Backend &amp; vận hành</dt><dd>FastAPI, Celery, Redis, PostgreSQL, SQLAlchemy/Alembic, Go (Gin), Spring Boot, Playwright, Docker Compose, GitHub Actions, Cloudflare Tunnel</dd>
   <dt>Dữ liệu</dt><dd>Airflow, Apache Iceberg, Trino, MinIO, NebulaGraph (nGQL), MySQL</dd>
   <dt>Frontend</dt><dd>React, TypeScript, Vite, Tailwind CSS</dd>

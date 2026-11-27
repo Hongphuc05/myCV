@@ -68,6 +68,9 @@ strong, b { font-weight: 600; }
 .actions { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 2.5rem; }
 .actions-center { justify-content: center; }
 
+.lang { font: 500 .72rem var(--font); letter-spacing: .14em; color: var(--text); background: none; cursor: pointer; padding: .55rem .9rem; border: 1px solid rgb(255 255 255 / .25); border-radius: 999px; margin-right: -1.5rem; }
+.lang:hover { border-color: var(--lilac); }
+
 /* ---------------- hero ---------------- */
 .hero { position: relative; overflow-x: clip; min-height: 100svh; display: grid; grid-template-rows: 1fr auto; padding-top: 4.75rem; isolation: isolate; }
 .hero-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden;
@@ -254,9 +257,7 @@ h1 .outline {
 .states span { font-size: .66rem; letter-spacing: .12em; padding: .35rem .7rem; border-radius: .4rem; border: 1px solid var(--line); color: #BDBBCB; }
 .states span:last-child { border-color: rgb(74 222 128 / .5); color: #A7F3C3; }
 
-/* 02 frames */
-.frames { display: grid; grid-template-columns: repeat(4, 1fr); gap: .9rem; padding: 1.25rem; }
-.frames img { width: 100%; aspect-ratio: 4 / 3.6; object-fit: cover; border-radius: .8rem; }
+.flow-5 { grid-template-columns: repeat(5, 1fr); }
 
 /* 03 graph */
 .graph-body { display: grid; grid-template-columns: 1.5fr 1fr; align-items: center; gap: 1rem; padding: 1.25rem 1.75rem;
@@ -310,6 +311,7 @@ h1 .outline {
 /* ---------------- responsive ---------------- */
 @media (max-width: 62rem) {
   .nav { gap: 1rem; }
+  .lang { margin-right: 0; }
   .nav ul { gap: 1.25rem; }
   .hero-inner { grid-template-columns: 1fr; padding-top: 2rem; }
   .badge-wrap { padding-top: 5rem; margin-top: 1rem; }
@@ -327,12 +329,11 @@ h1 .outline {
   .chips { justify-content: flex-start; }
   .flow { grid-template-columns: repeat(3, 1fr); row-gap: 2rem; }
   .flow::before { display: none; }
-  .frames { grid-template-columns: repeat(2, 1fr); }
   .graph-body, .preview-max { grid-template-columns: 1fr; }
 }
 @media (max-width: 40rem) {
   .nav ul { display: none; }
-  .nav .pill-small { margin-inline-start: auto; }
+  .lang { margin: 0 0 0 auto; }
   .hero-facts { flex-wrap: wrap; gap: 1.25rem 2rem; }
   .card-head { grid-template-columns: auto 1fr; }
   .card-head .pill { grid-column: 1 / -1; justify-self: start; }
