@@ -1,947 +1,244 @@
-<!DOCTYPE html>
-<html lang="vi" data-theme="dark">
+<!doctype html>
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nguyễn Trọng Hồng Phúc - AI Engineer Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyễn Trọng Hồng Phúc — AI Engineer</title>
+<meta name="description" content="AI Engineer: AI agent, computer vision và NLP đang vận hành trong production. Tacahu Ops cho Printerval, pipeline phim hoạt hình bằng AI, phát hiện gian lận hoá đơn trên đồ thị.">
+<meta property="og:title" content="Nguyễn Trọng Hồng Phúc — AI Engineer">
+<meta property="og:description" content="AI agent, computer vision và NLP đang chạy thật trong production.">
+<meta property="og:image" content="https://my-cv-brown-tau.vercel.app/assets/portrait.jpg">
+<meta name="theme-color" content="#EEF0EC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap&subset=vietnamese">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Loading Screen -->
-    <div id="loadingScreen" class="loading-screen">
-        <div class="loading-content">
-            <svg class="logo-svg" viewBox="0 0 100 100">
-                <polygon points="50,5 90,25 90,75 50,95 10,75 10,25" fill="none" stroke="url(#svg-glow-gradient)" stroke-width="3"></polygon>
-                <path d="M 32 30 L 32 70 M 32 50 L 48 50 M 48 30 L 48 70" fill="none" stroke="var(--text-primary)" stroke-width="5" stroke-linecap="round"></path>
-                <path d="M 56 70 L 56 30 L 68 30 C 74 30 74 46 68 46 L 56 46" fill="none" stroke="var(--text-primary)" stroke-width="5" stroke-linecap="round"></path>
-                <defs>
-                    <linearGradient id="svg-glow-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="#8b5cf6"></stop>
-                        <stop offset="100%" stop-color="#06b6d4"></stop>
-                    </linearGradient>
-                </defs>
-            </svg>
-            <div class="loading-bar-container">
-                <div class="loading-bar-fill" id="loadingBarFill"></div>
-            </div>
-            <div class="loading-text">INITIALIZING AI PORTFOLIO v2026...</div>
-        </div>
+<a class="skip" href="#main">Bỏ qua tới nội dung</a>
+
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Chính">
+    <a class="mark" href="#top" aria-label="Về đầu trang">HP</a>
+    <ul>
+      <li><a href="#he-thong">Hệ thống</a></li>
+      <li><a href="#nghien-cuu">Nghiên cứu</a></li>
+      <li><a href="#kinh-nghiem">Kinh nghiệm</a></li>
+      <li><a href="#ky-nang">Kỹ năng</a></li>
+      <li><a href="#lien-he">Liên hệ</a></li>
+    </ul>
+    <a class="btn btn-small" href="Hongphuc_cv.pdf" download>Tải CV</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap" id="top">
+    <div class="hero-text">
+      <p class="hero-role">AI Engineer, Hà Nội</p>
+      <h1>Nguyễn Trọng<br>Hồng Phúc</h1>
+      <p class="lead">Tôi xây AI agent, mô hình thị giác và NLP, rồi giữ chúng chạy ổn trong production. Hiện đang vận hành hệ thống điều phối đơn design cho đội outsource của Printerval và một pipeline làm phim hoạt hình hoàn toàn bằng AI.</p>
+      <div class="actions">
+        <a class="btn" href="Hongphuc_cv.pdf" download>Tải CV (PDF)</a>
+        <a class="btn btn-ghost" href="#he-thong">Xem hệ thống đang chạy</a>
+      </div>
     </div>
+    <img class="portrait" src="assets/portrait.jpg" alt="Chân dung Nguyễn Trọng Hồng Phúc" width="626" height="720" fetchpriority="high">
+  </section>
 
-    <!-- Background grid decoration -->
-    <div class="tech-bg-container">
-        <div class="tech-grid"></div>
+  <section class="flow-band" aria-labelledby="flow-title">
+    <div class="wrap">
+      <h2 id="flow-title" class="flow-title">Một đơn design đi qua Tacahu Ops</h2>
+      <ol class="flow">
+        <li><b>Printerval</b><span>Job design mới xuất hiện</span></li>
+        <li><b>Crawl</b><span>HTTP API, Playwright khi API thiếu dữ liệu</span></li>
+        <li class="is-ai"><b>DINOv2 kiểm trùng</b><span>Agent chạy trên GPU máy Support</span></li>
+        <li><b>Phân công</b><span>Designer nhận việc qua web và Telegram</span></li>
+        <li><b>Nộp bài</b><span>Link + mockup, đẩy ngược lên Printerval</span></li>
+        <li><b>QC và Fix</b><span>Đọc chat QC, mở lại vòng sửa</span></li>
+      </ol>
     </div>
+  </section>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">HP</a>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Trang chủ</a></li>
-                <li><a href="#about" class="nav-link">Giới thiệu</a></li>
-                <li><a href="#skills" class="nav-link">Kỹ năng</a></li>
-                <li><a href="#experience" class="nav-link">Kinh nghiệm</a></li>
-                <li><a href="#projects" class="nav-link">Dự án</a></li>
-                <li><a href="#contact" class="nav-link">Liên hệ</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
+  <section class="section wrap" id="he-thong" aria-labelledby="sys-title">
+    <header class="section-head">
+      <h2 id="sys-title">Đang chạy thật</h2>
+      <p>Những hệ thống có người dùng thật, dữ liệu thật và lỗi thật lúc 3 giờ sáng.</p>
+    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <div class="hero-badge">
-                        <span class="badge-dot"></span>
-                        <span>Sẵn sàng cho các cơ hội mới</span>
-                    </div>
-                    <p class="hero-greeting">Xin chào, tôi là</p>
-                    <h1 class="hero-name">Nguyễn Trọng Hồng Phúc</h1>
-                    <h2 class="hero-title">
-                        <span class="typing-text-gradient typing-text"></span>
-                        <span class="cursor">|</span>
-                    </h2>
-                    <p class="hero-description">
-                        Tôi là sinh viên ngành Trí tuệ nhân tạo, có nền tảng về Machine Learning, phát triển phần mềm và các công cụ tự động hóa. Tôi mong muốn được tham gia vào môi trường làm việc thực tế để áp dụng kiến thức AI, xây dựng hệ thống phần mềm và triển khai các giải pháp tự động hóa nhằm giải quyết bài toán doanh nghiệp. Trong dài hạn, tôi định hướng phát triển trở thành AI Engineer có khả năng thiết kế, phát triển và vận hành các hệ thống thông minh ở môi trường production.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="Hongphuc_cv.pdf" download="Hongphuc_cv.pdf" class="btn btn-primary">
-                            <i class="fas fa-download"></i> Tải CV của tôi
-                        </a>
-                        <a href="#projects" class="btn btn-secondary">
-                            <i class="fas fa-arrow-right"></i> Dự án
-                        </a>
-                        <a href="#contact" class="btn btn-secondary">
-                            <i class="fas fa-envelope"></i> Liên hệ
-                        </a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="image-container">
-                        <div class="profile-aura"></div>
-                        <div class="profile-image-wrapper">
-                            <img src="frontend/public/cv_pic.jpg" alt="Nguyễn Trọng Hồng Phúc" class="profile-image">
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="scroll-indicator">
-                <div class="mouse">
-                    <div class="wheel"></div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <article class="system system-lead">
+      <div class="system-meta">
+        <p class="status status-live">Production</p>
+        <p>09/2026 – nay</p>
+        <p>Tự host trên VPS</p>
+      </div>
+      <div class="system-body">
+        <h3>Tacahu Ops</h3>
+        <p class="system-kicker">AI agent điều phối đơn design cho đội outsource Printerval</p>
+        <p>Trước đây mỗi đơn được copy tay từ Printerval, chia việc qua tin nhắn và kiểm ảnh trùng bằng mắt. Giờ một hệ thống lo hết vòng đời đơn: lấy job về, phát hiện đơn trùng, chia designer, nhận bài, đẩy kết quả ngược lên Printerval và mở lại vòng Fix khi QC trả về.</p>
+        <ul class="facts">
+          <li>Agent so khớp ảnh bằng <strong>DINOv2</strong> chạy trên GPU/CPU máy nhân viên Support, nhận job qua lease và chỉ tải phần ảnh mới. Server production không cần cài torch.</li>
+          <li>Máy trạng thái 8 state có idempotency, optimistic concurrency và audit. Các lệnh ghi ra Printerval chạy tuần tự trên một queue Celery riêng.</li>
+          <li>Bot Telegram báo việc theo template lưu trong DB, đọc chat QC để lấy lý do Fix, và backup định kỳ sang Google Sheets.</li>
+        </ul>
+        <dl class="numbers">
+          <div><dt>Commit</dt><dd>480+</dd></div>
+          <div><dt>Trạng thái đơn</dt><dd>8</dd></div>
+          <div><dt>Worker</dt><dd>Celery + Beat</dd></div>
+        </dl>
+        <p class="stack">FastAPI, PostgreSQL, Redis, Celery, Playwright, DINOv2/PyTorch, React 19, TypeScript, Tailwind, Docker Compose, GitHub Actions, Cloudflare Tunnel</p>
+        <p class="links"><a href="https://github.com/Hongphuc05/pinterva-manager">Mã nguồn trên GitHub</a></p>
+      </div>
+    </article>
 
-    <!-- Stats Dashboard Section -->
-    <section id="stats" class="stats-section">
-        <div class="container">
-            <div class="stats-header">
-                <span class="stats-badge">Personal Analytics</span>
-                <h2 class="stats-section-title">Chỉ số hoạt động</h2>
-            </div>
-            <div class="stats-grid">
-                <div class="stat-card glass-card" style="--glow-color: rgba(139, 92, 246, 0.15)">
-                    <div class="stat-glow-effect"></div>
-                    <div class="stat-card-content">
-                        <div class="stat-top">
-                            <div class="stat-icon-wrapper" style="background: rgba(139, 92, 246, 0.15)">
-                                <i class="fas fa-brain stat-icon"></i>
-                           </div>
-                           <span class="stat-value-gradient" style="background-image: linear-gradient(135deg, #8b5cf6, #6366f1)">15+</span>
-                        </div>
-                        <h3 class="stat-label">Mô hình AI huấn luyện</h3>
-                        <p class="stat-desc">ConvNeXt, YOLOv8, Transformer, FaceNet</p>
-                    </div>
-                </div>
-                <div class="stat-card glass-card" style="--glow-color: rgba(6, 182, 212, 0.15)">
-                    <div class="stat-glow-effect"></div>
-                    <div class="stat-card-content">
-                        <div class="stat-top">
-                            <div class="stat-icon-wrapper" style="background: rgba(6, 182, 212, 0.15)">
-                                <i class="fas fa-database stat-icon"></i>
-                            </div>
-                            <span class="stat-value-gradient" style="background-image: linear-gradient(135deg, #06b6d4, #10b981)">180 GB+</span>
-                        </div>
-                        <h3 class="stat-label">Dữ liệu đã tiền xử lý</h3>
-                        <p class="stat-desc">Dữ liệu ảnh, văn bản y tế, camera giao thông</p>
-                    </div>
-                </div>
-                <div class="stat-card glass-card" style="--glow-color: rgba(99, 102, 241, 0.15)">
-                    <div class="stat-glow-effect"></div>
-                    <div class="stat-card-content">
-                        <div class="stat-top">
-                            <div class="stat-icon-wrapper" style="background: rgba(99, 102, 241, 0.15)">
-                                <i class="fas fa-code-branch stat-icon"></i>
-                            </div>
-                            <span class="stat-value-gradient" style="background-image: linear-gradient(135deg, #6366f1, #8b5cf6)">900+</span>
-                        </div>
-                        <h3 class="stat-label">GitHub Contributions</h3>
-                        <p class="stat-desc">Lưu trữ mã nguồn chất lượng cao</p>
-                    </div>
-                </div>
-                <div class="stat-card glass-card" style="--glow-color: rgba(16, 185, 129, 0.15)">
-                    <div class="stat-glow-effect"></div>
-                    <div class="stat-card-content">
-                        <div class="stat-top">
-                            <div class="stat-icon-wrapper" style="background: rgba(16, 185, 129, 0.15)">
-                                <i class="fas fa-trophy stat-icon"></i>
-                            </div>
-                            <span class="stat-value-gradient" style="background-image: linear-gradient(135deg, #10b981, #06b6d4)">94.6%</span>
-                        </div>
-                        <h3 class="stat-label">Độ chính xác trung bình</h3>
-                        <p class="stat-desc">Đánh giá trên bộ test chuyên biệt</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <article class="system">
+      <div class="system-meta">
+        <p class="status status-live">Đang phát hành</p>
+        <p>11/2026 – nay</p>
+      </div>
+      <div class="system-body">
+        <h3>Mùa Không Nắng</h3>
+        <p class="system-kicker">Series hoạt hình hậu tận thế làm hoàn toàn bằng AI, bản Việt và Anh</p>
+        <p>Mỗi tập 10–13 phút, khung dọc, khán giả vote cuối tập để chọn nhánh truyện cho tập sau. LLM viết và dịch kịch bản theo spec cứng, VieNeu-TTS đọc giọng Việt, Z-Image-Turbo sinh nền cảnh, nhân vật rig bằng SVG và dựng hình bằng HyperFrames. Tất cả chạy local, có Studio dashboard theo dõi từng beat, hàng đợi sinh ảnh và chi phí token.</p>
+        <p class="stack">Claude API, VieNeu-TTS, Z-Image-Turbo (mflux), HyperFrames, Python</p>
+      </div>
+    </article>
 
-    <!-- About Section (Bento Grid) -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">Giới thiệu</h2>
-            <div class="about-grid">
-                <!-- Main Card: Goal -->
-                <div class="about-card main-card glass-card">
-                    <div class="card-header">
-                        <i class="fas fa-bullseye card-icon glow-icon"></i>
-                        <h3>Mục tiêu nghề nghiệp</h3>
-                    </div>
-                    <p class="goal-text">
-                        Tôi là sinh viên ngành Trí tuệ nhân tạo, có nền tảng về Machine Learning, phát triển phần mềm và các công cụ tự động hóa. Tôi mong muốn được tham gia vào môi trường làm việc thực tế để áp dụng kiến thức AI, xây dựng hệ thống phần mềm và triển khai các giải pháp tự động hóa nhằm giải quyết bài toán doanh nghiệp. Trong dài hạn, tôi định hướng phát triển trở thành AI Engineer có khả năng thiết kế, phát triển và vận hành các hệ thống thông minh ở môi trường production.
-                    </p>
-                    <div class="intro-badges">
-                        <span class="intro-badge">Deep Learning</span>
-                        <span class="intro-badge">Computer Vision</span>
-                        <span class="intro-badge">MLOps</span>
-                        <span class="intro-badge">AI Deployment</span>
-                    </div>
-                </div>
+    <article class="system">
+      <div class="system-meta">
+        <p class="status">Thehegeo</p>
+        <p>08/2026</p>
+      </div>
+      <div class="system-body">
+        <h3>Phát hiện mua bán lòng vòng</h3>
+        <p class="system-kicker">Dò chu trình hoá đơn gian lận VAT trên NebulaGraph</p>
+        <p>Pipeline 7 bước từ CSV hoá đơn tới báo cáo rủi ro và câu nGQL vẽ sẵn. Chạy trên dữ liệu thật của 98 doanh nghiệp Hà Nội: 8.976 hoá đơn gộp thành 7.945 cạnh, tìm ra 2.429 chu trình 5 chặng trong khoảng 15 giây.</p>
+        <dl class="numbers">
+          <div><dt>Chu trình tìm thấy</dt><dd>2.429</dd></div>
+          <div><dt>Cờ đỏ</dt><dd>1.074</dd></div>
+          <div><dt>Thời gian dò</dt><dd>~15 giây</dd></div>
+        </dl>
+        <p class="links"><a href="https://github.com/Hongphuc05/detecting-cheat-by-nebula">Mã nguồn trên GitHub</a></p>
+      </div>
+    </article>
 
-                <!-- Education Card -->
-                <div class="about-card education-card glass-card">
-                    <div class="card-header">
-                        <i class="fas fa-graduation-cap card-icon glow-icon"></i>
-                        <h3>Học vấn</h3>
-                    </div>
-                    <h4 class="school-name">Trường Đại học Công nghệ - ĐHQGHN</h4>
-                    <div class="school-details">
-                        <span class="school-major">Ngành: Trí tuệ nhân tạo</span>
-                        <span class="school-gpa">GPA: 3.2</span>
-                    </div>
-                    <p class="school-period">08/2023 - 02/2027</p>
-                </div>
-
-                <!-- Achievements Card -->
-                <div class="about-card achievements-card glass-card">
-                    <div class="card-header">
-                        <i class="fas fa-trophy card-icon glow-icon"></i>
-                        <h3>Thành tựu</h3>
-                    </div>
-                    <ul class="achievement-list">
-                        <li>
-                            <i class="fas fa-check check-icon"></i>
-                            <span>Chung kết 10% thí sinh xuất sắc Naver Hackathon</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-check check-icon"></i>
-                            <span>Giải khuyến khích UET Makathon</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Kỹ năng & Công nghệ</h2>
-            <div class="skills-grid">
-                <!-- AI/ML Category -->
-                <div class="skill-category glass-card">
-                    <div class="category-header">
-                        <div class="icon-wrapper">
-                            <i class="fas fa-brain category-icon glow-icon"></i>
-                        </div>
-                        <h3>Machine Learning & AI</h3>
-                    </div>
-                    <div class="skill-items-grid">
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #3776ab; --hover-shadow: rgba(55, 118, 171, 0.1);">
-                            <span class="skill-dot" style="background-color: #3776ab;"></span>
-                            Python
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #ee4c2c; --hover-shadow: rgba(238, 76, 44, 0.1);">
-                            <span class="skill-dot" style="background-color: #ee4c2c;"></span>
-                            TensorFlow / PyTorch
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #ee4c2c; --hover-shadow: rgba(238, 76, 44, 0.1);">
-                            <span class="skill-dot" style="background-color: #ee4c2c;"></span>
-                            Deep Learning
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #6366f1; --hover-shadow: rgba(99, 102, 241, 0.1);">
-                            <span class="skill-dot" style="background-color: #6366f1;"></span>
-                            Data Preprocessing
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Software Development Category -->
-                <div class="skill-category glass-card">
-                    <div class="category-header">
-                        <div class="icon-wrapper">
-                            <i class="fas fa-code category-icon glow-icon"></i>
-                        </div>
-                        <h3>Software Development</h3>
-                    </div>
-                    <div class="skill-items-grid">
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #10b981; --hover-shadow: rgba(16, 185, 129, 0.1);">
-                            <span class="skill-dot" style="background-color: #10b981;"></span>
-                            FastAPI / Spring Boot
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #10b981; --hover-shadow: rgba(16, 185, 129, 0.1);">
-                            <span class="skill-dot" style="background-color: #10b981;"></span>
-                            RESTful API
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #6366f1; --hover-shadow: rgba(99, 102, 241, 0.1);">
-                            <span class="skill-dot" style="background-color: #6366f1;"></span>
-                            SQL (MySQL/PostgreSQL)
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #f05032; --hover-shadow: rgba(240, 80, 50, 0.1);">
-                            <span class="skill-dot" style="background-color: #f05032;"></span>
-                            Git
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Data Engineering Category -->
-                <div class="skill-category glass-card">
-                    <div class="category-header">
-                        <div class="icon-wrapper">
-                            <i class="fas fa-database category-icon glow-icon"></i>
-                        </div>
-                        <h3>Data Engineering</h3>
-                    </div>
-                    <div class="skill-items-grid">
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #017ce8; --hover-shadow: rgba(1, 124, 232, 0.1);">
-                            <span class="skill-dot" style="background-color: #017ce8;"></span>
-                            Airflow
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #276878; --hover-shadow: rgba(39, 104, 120, 0.1);">
-                            <span class="skill-dot" style="background-color: #276878;"></span>
-                            Iceberg
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #dd00a1; --hover-shadow: rgba(221, 0, 161, 0.1);">
-                            <span class="skill-dot" style="background-color: #dd00a1;"></span>
-                            Trino
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #00bfa5; --hover-shadow: rgba(0, 191, 165, 0.1);">
-                            <span class="skill-dot" style="background-color: #00bfa5;"></span>
-                            NebulaGraph
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #c72c48; --hover-shadow: rgba(199, 44, 72, 0.1);">
-                            <span class="skill-dot" style="background-color: #c72c48;"></span>
-                            MinIO
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Automation Category -->
-                <div class="skill-category glass-card">
-                    <div class="category-header">
-                        <div class="icon-wrapper">
-                            <i class="fas fa-robot category-icon glow-icon"></i>
-                        </div>
-                        <h3>Automation & Testing</h3>
-                    </div>
-                    <div class="skill-items-grid">
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #06b6d4; --hover-shadow: rgba(6, 182, 212, 0.1);">
-                            <span class="skill-dot" style="background-color: #06b6d4;"></span>
-                            Selenium / Playwright
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #06b6d4; --hover-shadow: rgba(6, 182, 212, 0.1);">
-                            <span class="skill-dot" style="background-color: #06b6d4;"></span>
-                            Web Scraping
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #6366f1; --hover-shadow: rgba(99, 102, 241, 0.1);">
-                            <span class="skill-dot" style="background-color: #6366f1;"></span>
-                            CI/CD
-                        </div>
-                    </div>
-                </div>
-
-                <!-- DevOps Category -->
-                <div class="skill-category glass-card">
-                    <div class="category-header">
-                        <div class="icon-wrapper">
-                            <i class="fas fa-cloud category-icon glow-icon"></i>
-                        </div>
-                        <h3>DevOps & Cloud</h3>
-                    </div>
-                    <div class="skill-items-grid">
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #2496ed; --hover-shadow: rgba(36, 150, 237, 0.1);">
-                            <span class="skill-dot" style="background-color: #2496ed;"></span>
-                            Docker
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #6366f1; --hover-shadow: rgba(99, 102, 241, 0.1);">
-                            <span class="skill-dot" style="background-color: #6366f1;"></span>
-                            GitHub Actions
-                        </div>
-                        <div class="skill-badge-item" style="border: 1px solid var(--border-color); --hover-border: #ff9900; --hover-shadow: rgba(255, 153, 0, 0.1);">
-                            <span class="skill-dot" style="background-color: #ff9900;"></span>
-                            AWS / GCP (Cơ bản)
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Github Activity Section -->
-    <section id="github-activity" class="github-section">
-        <div class="container">
-            <div class="github-card glass-card">
-                <div class="github-header">
-                    <div class="github-title-wrapper">
-                        <i class="fab fa-github github-logo"></i>
-                        <div>
-                            <h3>Hoạt động GitHub</h3>
-                            <p class="github-username">@Hongphuc05</p>
-                        </div>
-                    </div>
-                    <a href="https://github.com/Hongphuc05" target="_blank" class="btn btn-secondary github-link-btn">
-                        Xem GitHub chính thức <i class="fas fa-external-link-alt" style="margin-left: 5px;"></i>
-                    </a>
-                </div>
-                <div class="github-stats-summary">
-                    <div class="summary-item">
-                        <span class="summary-num" id="githubTotalCommits">728</span>
-                        <span class="summary-lbl">Commits trong 6 tháng qua</span>
-                    </div>
-                    <div class="summary-item">
-                        <span class="summary-num">98.4%</span>
-                        <span class="summary-lbl">Tỷ lệ thành công build CI/CD</span>
-                    </div>
-                    <div class="summary-item">
-                        <span class="summary-num">4</span>
-                        <span class="summary-lbl">Dự án công khai chính</span>
-                    </div>
-                </div>
-                <div class="github-grid-container">
-                    <div class="days-label">
-                        <span>T2</span>
-                        <span>T4</span>
-                        <span>T6</span>
-                    </div>
-                    <div class="github-grid" id="githubGrid">
-                        <!-- populated dynamically in script.js -->
-                    </div>
-                </div>
-                <div class="github-tooltip-holder">
-                    <div class="github-tooltip-placeholder" id="githubTooltip">
-                        Rê chuột lên ô vuông để xem chi tiết số lượng commit
-                    </div>
-                </div>
-                <div class="github-legend">
-                    <span>Ít hơn</span>
-                    <div class="legend-cell level-0"></div>
-                    <div class="legend-cell level-1"></div>
-                    <div class="legend-cell level-2"></div>
-                    <div class="legend-cell level-3"></div>
-                    <div class="legend-cell level-4"></div>
-                    <span>Nhiều hơn</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2 class="section-title">Kinh nghiệm làm việc</h2>
-            <div class="timeline-container">
-                <div class="timeline-track-bg"></div>
-                <div class="timeline-track-fill" id="timelineTrackFill"></div>
-                <div class="timeline">
-                <!-- THEHEGEO Company -->
-                <div class="timeline-item">
-                    <div class="timeline-dot-wrapper">
-                        <div class="timeline-dot-glow"></div>
-                        <div class="timeline-dot">
-                            <i class="fas fa-briefcase timeline-icon"></i>
-                        </div>
-                    </div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <span class="timeline-date">02/2026 - Hiện tại</span>
-                            <span class="timeline-location">
-                                <i class="fas fa-map-marker-alt"></i> Hà Nội
-                            </span>
-                        </div>
-                        <h3>Kỹ Sư Dữ Liệu</h3>
-                        <h4 class="timeline-company">Công ty TNHH THEHEGEO - Sở KHCN Hà Nội</h4>
-                        <p class="timeline-desc">Phát triển hệ thống Data Lakehouse &amp; Cơ sở dữ liệu Đồ thị (Graph DB) phân tích rủi ro dữ liệu thuế và hóa đơn doanh nghiệp.</p>
-                        <div class="timeline-achievements-title">Kết quả đạt được:</div>
-                        <ul class="achievements">
-                            <li>
-                                <span class="bullet-point"></span>
-                                <span>Thiết kế &amp; triển khai thành công luồng Event-Driven Data Lakehouse (Bronze - Silver - Gold) từ A-Z bằng Apache Iceberg, Apache Airflow, MinIO và EventBridge để tự động hóa xử lý tờ khai BCTC và dữ liệu hóa đơn.</span>
-                            </li>
-                            <li>
-                                <span class="bullet-point"></span>
-                                <span>Ứng dụng CSDL đồ thị NebulaGraph (nGQL) trích xuất mạng lưới quan hệ doanh nghiệp, kết hợp nhãn AI hỗ trợ phát hiện rủi ro giao dịch bất thường và hóa đơn khống.</span>
-                            </li>
-                            <li>
-                                <span class="bullet-point"></span>
-                                <span>Phát triển kỹ năng làm sạch dữ liệu lớn (ETL/Data Quality), tính toán Feature tài chính, tối ưu truy vấn (Redis Cache / Lakehouse Compaction) và giải quyết vấn đề testing / sửa lỗi hệ thống.</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Guu&T Interior Company -->
-                <div class="timeline-item">
-                    <div class="timeline-dot-wrapper">
-                        <div class="timeline-dot-glow"></div>
-                        <div class="timeline-dot">
-                            <i class="fas fa-briefcase timeline-icon"></i>
-                        </div>
-                    </div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <span class="timeline-date">12/2025 - 07/2026</span>
-                            <span class="timeline-location">
-                                <i class="fas fa-map-marker-alt"></i> Vinhomes Smart City, Hà Nội
-                            </span>
-                        </div>
-                        <h3>Leader Đội Ngũ Phát Triển Dự Án AI &amp; Lập Trình Viên Phần Mềm</h3>
-                        <h4 class="timeline-company">Công ty Nội thất GUU&amp;T</h4>
-                        <p class="timeline-desc">Phát triển đội ngũ AI agent quản lý quy trình làm việc cho lĩnh vực kiến trúc sư.</p>
-                        <div class="timeline-achievements-title">Kết quả đạt được:</div>
-                        <ul class="achievements">
-                            <li>
-                                <span class="bullet-point"></span>
-                                <span>Học được cách ứng dụng các AI agent để thay thế các quy trình nghiệp vụ thực tế.</span>
-                            </li>
-                            <li>
-                                <span class="bullet-point"></span>
-                                <span>Thiết kế và deploy một trang web ra thị trường từ a-z (<a href="https://www.guut.com.vn" target="_blank" class="timeline-link">www.guut.com.vn</a>).</span>
-                            </li>
-                            <li>
-                                <span class="bullet-point"></span>
-                                <span>Phát triển kỹ năng giải quyết vấn đề, testing và sửa lỗi.</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Hospital 108 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot-wrapper">
-                        <div class="timeline-dot-glow"></div>
-                        <div class="timeline-dot">
-                            <i class="fas fa-briefcase timeline-icon"></i>
-                        </div>
-                    </div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <span class="timeline-date">09/2025 - 06/2026</span>
-                            <span class="timeline-location">
-                                <i class="fas fa-map-marker-alt"></i> Khoa Trang Bị
-                            </span>
-                        </div>
-                        <h3>Thực Tập Sinh Phần Mềm Khoa Trang Bị</h3>
-                        <h4 class="timeline-company">Bệnh Viện Trung Ương Quân Đội 108</h4>
-                        <p class="timeline-desc">Làm website quản lí vật tư y tế của bệnh viện.</p>
-                        <div class="timeline-achievements-title">Kết quả đạt được:</div>
-                        <ul class="achievements">
-                            <li>
-                                <span class="bullet-point"></span>
-                                <span>Học được cách triển khai một dự án phần mềm hoàn chỉnh.</span>
-                            </li>
-                            <li>
-                                <span class="bullet-point"></span>
-                                <span>Làm việc trực tiếp với API và database nội bộ.</span>
-                            </li>
-                            <li>
-                                <span class="bullet-point"></span>
-                                <span>Phát triển kỹ năng làm việc nhóm và thiết kế hệ thống trong môi trường thực tế.</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div> <!-- end of timeline -->
-            </div> <!-- end of timeline-container -->
-        </div>
-    </section>
-
-    <!-- Certificates & Achievements Section -->
-    <section id="certificates" class="certs-section">
-        <div class="container">
-            <div class="certs-header">
-                <span class="certs-badge">Chứng chỉ & Giải thưởng</span>
-                <h2 class="certs-title">Thành tựu nổi bật</h2>
-            </div>
-            <div class="certs-grid">
-                <div class="cert-card glass-card">
-                    <div class="cert-glow"></div>
-                    <div class="cert-content">
-                        <div class="cert-top">
-                            <div class="cert-icon-box">
-                                <i class="fas fa-award cert-icon"></i>
-                            </div>
-                            <span class="cert-date">
-                                <i class="far fa-calendar-alt calendar-icon"></i> 10/2020
-                            </span>
-                        </div>
-                        <h3 class="cert-card-title">Chung kết 10% thí sinh xuất sắc Naver Hackathon</h3>
-                        <h4 class="cert-issuer">Naver Vietnam & UET</h4>
-                        <p class="cert-desc">Phát triển mô hình Deep Learning nhận dạng vật thể và hành vi bất thường trong hệ thống an ninh giám sát thông minh.</p>
-                        <div class="cert-footer">
-                           <a href="#" class="cert-link">Xem chứng nhận <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Award 2 -->
-                <div class="cert-card glass-card">
-                    <div class="cert-glow"></div>
-                    <div class="cert-content">
-                        <div class="cert-top">
-                            <div class="cert-icon-box">
-                                <i class="fas fa-award cert-icon"></i>
-                            </div>
-                            <span class="cert-date">
-                                <i class="far fa-calendar-alt calendar-icon"></i> 11/2019
-                            </span>
-                        </div>
-                        <h3 class="cert-card-title">Giải khuyến khích UET Makathon</h3>
-                        <h4 class="cert-issuer">Trường Đại học Công nghệ - ĐHQGHN</h4>
-                        <p class="cert-desc">Thiết hệ thống thiết bị IoT giám sát và cảnh báo rò rỉ khí gas tích hợp mạng nơ-ron đánh giá độ rủi ro cháy nổ.</p>
-                        <div class="cert-footer">
-                           <a href="#" class="cert-link">Xem chứng nhận <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <!-- DL Cert -->
-                <div class="cert-card glass-card">
-                    <div class="cert-glow"></div>
-                    <div class="cert-content">
-                        <div class="cert-top">
-                            <div class="cert-icon-box">
-                                <i class="fas fa-award cert-icon"></i>
-                            </div>
-                            <span class="cert-date">
-                                <i class="far fa-calendar-alt calendar-icon"></i> 05/2023
-                            </span>
-                        </div>
-                        <h3 class="cert-card-title">Chứng chỉ Deep Learning Specialization</h3>
-                        <h4 class="cert-issuer">DeepLearning.AI / Coursera</h4>
-                        <p class="cert-desc">Nắm vững lý thuyết mạng nơ-ron (RNN, CNN, Transformers) và thực hành xây dựng mô hình học sâu chuyên sâu.</p>
-                        <div class="cert-footer">
-                           <a href="#" class="cert-link">Xem chứng nhận <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="projects-header">
-                <span class="projects-badge">Portfolio</span>
-                <h2 class="projects-section-title">Dự án tiêu biểu</h2>
-                <p class="projects-subtitle">Tìm kiếm dự án và lọc theo công nghệ sử dụng</p>
-            </div>
-
-            <!-- Search & Filter Controls -->
-            <div class="projects-controls">
-                <div class="search-input-wrapper">
-                    <i class="fas fa-search search-bar-icon"></i>
-                    <input type="text" id="projectSearch" placeholder="Tìm kiếm dự án..." class="projects-search-input">
-                </div>
-                <div class="projects-filter-tags" id="projectFilters">
-                    <button class="filter-tag-btn active" data-filter="All"><i class="fas fa-layer-group"></i> Tất cả</button>
-                    <button class="filter-tag-btn" data-filter="Transformer">Transformer</button>
-                    <button class="filter-tag-btn" data-filter="NLP">NLP</button>
-                    <button class="filter-tag-btn" data-filter="PyTorch">PyTorch</button>
-                    <button class="filter-tag-btn" data-filter="Computer Vision">Computer Vision</button>
-                    <button class="filter-tag-btn" data-filter="ConvNeXt">ConvNeXt</button>
-                    <button class="filter-tag-btn" data-filter="Fine-tuning">Fine-tuning</button>
-                    <button class="filter-tag-btn" data-filter="YOLOv8">YOLOv8</button>
-                </div>
-            </div>
-
-            <div class="projects-grid" id="projectsGrid">
-                <!-- Project 1: Medical Translation -->
-                <div class="project-card glass-card featured" data-tags="Transformer,NLP,PyTorch,Fine-tuning">
-                    <div class="project-glow-border"></div>
-                    <div class="project-content">
-                        <div class="project-top-row">
-                            <div class="project-icon-glow-wrapper">
-                                <i class="fas fa-language project-header-icon"></i>
-                            </div>
-                            <div class="project-meta-badges">
-                                <span class="featured-badge-static">Nổi bật</span>
-                                <span class="params-badge-static">90.5M tham số</span>
-                            </div>
-                        </div>
-                        <h3 class="project-card-title">Dịch máy Anh - Việt cho Y tế</h3>
-                        <p class="project-description">
-                            Xây dựng kiến trúc Transformer từ đầu (không dùng thư viện có sẵn hàm 'Transformer' mức cao) để hiểu sâu cơ chế hoạt động. Thu thập và xử lý bộ dữ liệu song ngữ chuyên ngành Y tế chất lượng cao. Huấn luyện mô hình cơ sở (Baseline) trên dữ liệu phổ thông và fine-tuning chuyên biệt hóa cho tác vụ y tế.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tech-tag">Transformer</span>
-                            <span class="tech-tag">NLP</span>
-                            <span class="tech-tag">PyTorch</span>
-                            <span class="tech-tag">Fine-tuning</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/moimoi05/ENGLISH-VIETNAMESE-TRANSLATION-FOR-MEDICAL-PURPOSES" target="_blank" class="project-link btn btn-secondary">
-                                <i class="fab fa-github"></i> GitHub Repository
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2: Object Detection -->
-                <div class="project-card glass-card featured" data-tags="Computer Vision,ConvNeXt,Fine-tuning,PyTorch">
-                    <div class="project-glow-border"></div>
-                    <div class="project-content">
-                        <div class="project-top-row">
-                            <div class="project-icon-glow-wrapper">
-                                <i class="fas fa-eye project-header-icon"></i>
-                            </div>
-                            <div class="project-meta-badges">
-                                <span class="featured-badge-static">Nổi bật</span>
-                            </div>
-                        </div>
-                        <h3 class="project-card-title">Hệ thống Phát hiện Đối tượng</h3>
-                        <p class="project-description">
-                            Xây dựng hệ thống phát hiện vật thể trong ảnh từ đầu với 5 nhãn, thực hiện kỹ thuật fine-tuning từ mô hình ConvNeXt.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tech-tag">Computer Vision</span>
-                            <span class="tech-tag">ConvNeXt</span>
-                            <span class="tech-tag">Fine-tuning</span>
-                            <span class="tech-tag">PyTorch</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/Hongphuc05/object-detection" target="_blank" class="project-link btn btn-secondary">
-                                <i class="fab fa-github"></i> GitHub Repository
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3: School Bus Tracker -->
-                <div class="project-card glass-card" data-tags="YOLOv8,FaceNet,Computer Vision,Backend">
-                    <div class="project-glow-border"></div>
-                    <div class="project-content">
-                        <div class="project-top-row">
-                            <div class="project-icon-glow-wrapper">
-                                <i class="fas fa-bus project-header-icon"></i>
-                            </div>
-                        </div>
-                        <h3 class="project-card-title">Quản lý học sinh trên xe đưa đón</h3>
-                        <p class="project-description">
-                            Hệ thống nhận dạng và quản lý người ra vào trên xe đưa đón học sinh sử dụng YOLOv8 để phát hiện người và FaceNet (MTCNN + InceptionResnetV1) để nhận diện mặt học sinh hoặc người lạ khi lên xuống xe. Xử lý backend và gửi danh sách lên website nhà trường.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tech-tag">YOLOv8</span>
-                            <span class="tech-tag">FaceNet</span>
-                            <span class="tech-tag">Computer Vision</span>
-                            <span class="tech-tag">Backend</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/thangtrandoan/thptht_AI" target="_blank" class="project-link btn btn-secondary">
-                                <i class="fab fa-github"></i> GitHub Repository
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4: Topic & Sentiment -->
-                <div class="project-card glass-card" data-tags="PhoBERT,NLP,Sentiment Analysis,Threshold Tuning">
-                    <div class="project-glow-border"></div>
-                    <div class="project-content">
-                        <div class="project-top-row">
-                            <div class="project-icon-glow-wrapper">
-                                <i class="fas fa-comments project-header-icon"></i>
-                            </div>
-                        </div>
-                        <h3 class="project-card-title">Phân tích Topic & Sentiment</h3>
-                        <p class="project-description">
-                            Phân tích chủ đề và cảm xúc của văn bản tiếng Việt sử dụng PhoBERT (SOTA) với tập dữ liệu khổng lồ (20GB văn bản). Áp dụng kỹ thuật Threshold Tuning để dò ngưỡng nhằm xử lý hiệu quả bài toán dữ liệu mất cân bằng nặng giữa các nhãn.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tech-tag">PhoBERT</span>
-                            <span class="tech-tag">NLP</span>
-                            <span class="tech-tag">Sentiment Analysis</span>
-                            <span class="tech-tag">Threshold Tuning</span>
-                        </div>
-                        <div class="project-footer">
-                            <a href="https://github.com/Hongphuc05/demo-web" target="_blank" class="project-link btn btn-secondary">
-                                <i class="fab fa-github"></i> GitHub Repository
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="projects-no-results" id="projectsNoResults" style="display: none;">
-                Không tìm thấy dự án nào phù hợp với bộ lọc hiện tại...
-            </div>
-        </div>
-    </section>
-
-    <!-- Blog & Knowledge Sharing Section -->
-    <section id="blog" class="blog-section">
-        <div class="container">
-            <div class="blog-header">
-                <span class="blog-badge">Knowledge Base</span>
-                <h2 class="blog-title">Bài viết chia sẻ</h2>
-            </div>
-            <div class="blog-grid">
-                <article class="blog-card glass-card">
-                    <div class="blog-content">
-                        <div class="blog-top">
-                            <div class="blog-tags">
-                                <span class="blog-tag">Computer Vision</span>
-                                <span class="blog-tag">ConvNeXt</span>
-                            </div>
-                            <span class="blog-time"><i class="far fa-clock"></i> 6 phút đọc</span>
-                        </div>
-                        <h3 class="blog-card-title"><a href="#">Fine-tuning ConvNeXt: Hướng tiếp cận thực tế</a></h3>
-                        <p class="blog-excerpt">Làm thế nào để tinh chỉnh mô hình ConvNeXt từ đầu cho tác vụ phát hiện vật thể với tập dữ liệu tùy chỉnh gồm 5 nhãn khác nhau đạt mAP cao.</p>
-                        <div class="blog-footer">
-                            <span class="blog-date">10/05/2026</span>
-                            <a href="#" class="blog-read-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </article>
-                <!-- Blog 2 -->
-                <article class="blog-card glass-card">
-                    <div class="blog-content">
-                        <div class="blog-top">
-                            <div class="blog-tags">
-                                <span class="blog-tag">NLP</span>
-                                <span class="blog-tag">Transformer</span>
-                            </div>
-                            <span class="blog-time"><i class="far fa-clock"></i> 8 phút đọc</span>
-                        </div>
-                        <h3 class="blog-card-title"><a href="#">Xây dựng Transformer từ đầu: Tại sao nên thử?</a></h3>
-                        <p class="blog-excerpt">Tự code các khối Multi-Head Attention, Feed Forward và Positional Encoding để hiểu cặn kẽ cơ chế học sâu của kiến trúc NLP hiện đại này.</p>
-                        <div class="blog-footer">
-                            <span class="blog-date">28/04/2026</span>
-                            <a href="#" class="blog-read-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </article>
-                <!-- Blog 3 -->
-                <article class="blog-card glass-card">
-                    <div class="blog-content">
-                        <div class="blog-top">
-                            <div class="blog-tags">
-                                <span class="blog-tag">MLOps</span>
-                                <span class="blog-tag">Edge AI</span>
-                            </div>
-                            <span class="blog-time"><i class="far fa-clock"></i> 5 phút đọc</span>
-                        </div>
-                        <h3 class="blog-card-title"><a href="#">Triển khai MLOps trên thiết bị Edge</a></h3>
-                        <p class="blog-excerpt">Tối ưu hóa dung lượng mô hình qua lượng tử hóa (Quantization) và chuyển đổi sang định dạng ONNX/TensorRT để chạy trực tiếp trên thiết bị Jetson Nano.</p>
-                        <div class="blog-footer">
-                            <span class="blog-date">12/03/2026</span>
-                            <a href="#" class="blog-read-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Theme Toggle Button -->
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <i class="fas fa-sun"></i>
-        <i class="fas fa-moon"></i>
-    </button>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Liên hệ với tôi</h2>
-            <div class="contact-card glass-card">
-                <div class="contact-info-panel">
-                    <div class="panel-header">
-                        <i class="fas fa-paper-plane panel-icon glow-icon"></i>
-                        <h3>Hãy kết nối để cùng phát triển</h3>
-                        <p>Tôi luôn cởi mở để thảo luận về các cơ hội hợp tác, dự án AI/Phần mềm hoặc nghiên cứu thú vị.</p>
-                    </div>
-
-                    <div class="contact-list">
-                        <a href="mailto:hongphucnguyentrong@gmail.com" class="contact-detail-item">
-                            <div class="item-icon-wrapper">
-                                <i class="fas fa-envelope item-icon"></i>
-                            </div>
-                            <div class="item-details">
-                                <span class="item-label">Email</span>
-                                <span class="item-text">hongphucnguyentrong@gmail.com</span>
-                            </div>
-                        </a>
-                        
-                        <a href="tel:0943914498" class="contact-detail-item">
-                            <div class="item-icon-wrapper">
-                                <i class="fas fa-phone item-icon"></i>
-                            </div>
-                            <div class="item-details">
-                                <span class="item-label">Điện thoại</span>
-                                <span class="item-text">0943 914 498</span>
-                            </div>
-                        </a>
-
-                        <div class="contact-detail-item no-link">
-                            <div class="item-icon-wrapper">
-                                <i class="fas fa-map-marker-alt item-icon"></i>
-                            </div>
-                            <div class="item-details">
-                                <span class="item-label">Địa điểm</span>
-                                <span class="item-text">Hà Nội, Việt Nam</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="contact-social-bar">
-                        <h4>Mạng xã hội</h4>
-                        <div class="social-links">
-                            <a href="https://github.com/Hongphuc05" target="_blank" class="social-link" aria-label="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn">
-                                <i class="fab fa-linkedin"></i>
-                            </a>
-                            <a href="mailto:hongphucnguyentrong@gmail.com" class="social-link" aria-label="Email">
-                                <i class="fas fa-envelope"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-container">
-            <p class="copyright">&copy; 2026 Nguyễn Trọng Hồng Phúc. All rights reserved.</p>
-            <p class="footer-made">
-                Made with <i class="fas fa-heart heart-icon"></i> and <i class="fas fa-coffee coffee-icon"></i>
-            </p>
-            <!-- Visitor Counter -->
-            <div class="visitor-counter" id="visitorCounter">
-                <i class="fas fa-users"></i> Lượt truy cập: <span id="visitorCount">1248</span>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Command Palette -->
-    <button class="cmd-palette-trigger" id="cmdPaletteTrigger" title="Nhấn Ctrl+K hoặc / để mở">
-        <span class="cmd-icon">⌘</span>
-        <span class="cmd-text">K</span>
-    </button>
-    <div class="cmd-palette-overlay" id="cmdPalette" style="display: none;">
-        <div class="cmd-palette-modal">
-            <div class="cmd-palette-search-wrapper">
-                <i class="fas fa-search cmd-search-icon"></i>
-                <input type="text" id="cmdInput" placeholder="Tìm kiếm lệnh (gõ để bắt đầu)..." class="cmd-palette-input">
-                <kbd class="cmd-kbd-indicator">ESC</kbd>
-            </div>
-            <div class="cmd-palette-results" id="cmdResults">
-                <!-- dynamic -->
-            </div>
-            <div class="cmd-palette-footer">
-                <div class="cmd-shortcuts">
-                    <span><kbd>↑↓</kbd> để di chuyển</span>
-                    <span><kbd>Enter</kbd> để chọn</span>
-                    <span><kbd>Esc</kbd> để đóng</span>
-                </div>
-            </div>
-        </div>
+    <div class="system-pair">
+      <article class="system system-small">
+        <p class="status">Plugin thương mại, 09/2026 – nay</p>
+        <h3>3ds Max Platform Extension</h3>
+        <p>Đưa thư viện nội thất trên web vào thẳng 3ds Max 2022: host C#/.NET + WebView2, bridge JavaScript ↔ MAXScript có allowlist hai phía và kiểm origin, đóng gói thành một file cài đặt.</p>
+        <p class="links"><a href="https://github.com/Hongphuc05/3d-max">Mã nguồn trên GitHub</a></p>
+      </article>
+      <article class="system system-small">
+        <p class="status">Đang phát triển</p>
+        <h3>Smart Schedule</h3>
+        <p>Chụp thời khoá biểu, PaddleOCR biến nó thành lịch lặp sau khi bạn duyệt. Trợ lý Qwen sửa lịch chỉ qua tool calling, còn việc xếp lịch giao cho scheduler deterministic thay vì LLM.</p>
+      </article>
     </div>
+  </section>
 
-    <!-- Back to top -->
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
+  <section class="section section-research" id="nghien-cuu" aria-labelledby="res-title">
+    <div class="wrap">
+      <header class="section-head">
+        <h2 id="res-title">Nền tảng nghiên cứu</h2>
+        <p>Các mô hình tôi tự xây hoặc fine-tune để hiểu tận gốc trước khi dùng trong sản phẩm.</p>
+      </header>
+      <div class="research">
+        <article class="paper paper-wide">
+          <img src="assets/school-bus.jpg" alt="Giao diện camera khoanh khung khuôn mặt học sinh được nhận diện, bên cạnh danh sách học sinh và trạng thái lên xe" width="1400" height="706" loading="lazy">
+          <div>
+            <h3>Quản lý học sinh trên xe đưa đón</h3>
+            <p>YOLOv8 phát hiện người, FaceNet (MTCNN + InceptionResnetV1) nhận ra học sinh hay người lạ khi lên xuống xe, backend gửi danh sách lên website nhà trường.</p>
+            <p class="stack">YOLOv8, FaceNet, PyTorch</p>
+            <p class="links"><a href="https://github.com/thangtrandoan/thptht_AI">GitHub</a></p>
+          </div>
+        </article>
+        <article class="paper">
+          <p class="paper-figure">90,5M <span>tham số</span></p>
+          <h3>Dịch máy Anh – Việt cho y tế</h3>
+          <p>Tự cài đặt Transformer từ đầu, không dùng lớp dựng sẵn. Huấn luyện baseline trên dữ liệu phổ thông rồi fine-tune bằng bộ song ngữ y tế tự thu thập.</p>
+          <p class="links"><a href="https://github.com/moimoi05/ENGLISH-VIETNAMESE-TRANSLATION-FOR-MEDICAL-PURPOSES">GitHub</a></p>
+        </article>
+        <article class="paper">
+          <p class="paper-figure">20 GB <span>văn bản</span></p>
+          <h3>Chủ đề và cảm xúc tiếng Việt</h3>
+          <p>PhoBERT phân loại chủ đề và cảm xúc; threshold tuning để mô hình không lệch khi các nhãn mất cân bằng nặng.</p>
+          <p class="links"><a href="https://github.com/Hongphuc05/demo-web">GitHub</a></p>
+        </article>
+        <article class="paper">
+          <p class="paper-figure">ConvNeXt <span>backbone</span></p>
+          <h3>Phát hiện đối tượng trong ảnh</h3>
+          <p>Kiến trúc dựa trên YOLOv3 với backbone fine-tune từ ConvNeXt, huấn luyện trên hai bộ dữ liệu phát hiện đối tượng lớn.</p>
+          <p class="links"><a href="https://github.com/Hongphuc05/object-detection">GitHub</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <script src="script.js"></script>
+  <section class="section wrap" id="kinh-nghiem" aria-labelledby="exp-title">
+    <header class="section-head">
+      <h2 id="exp-title">Kinh nghiệm</h2>
+    </header>
+    <ol class="timeline">
+      <li>
+        <p class="when">02/2026 – nay</p>
+        <div>
+          <h3>Kỹ sư dữ liệu</h3>
+          <p class="org">Công ty TNHH Thehegeo, Sở KH&amp;CN Hà Nội</p>
+          <p>Dựng Event-Driven Data Lakehouse (Bronze – Silver – Gold) bằng Iceberg, Airflow, MinIO và EventBridge cho tờ khai BCTC và hoá đơn. Dùng NebulaGraph dựng mạng quan hệ doanh nghiệp, kết hợp nhãn AI để phát hiện giao dịch bất thường và hoá đơn khống.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">12/2025 – 07/2026</p>
+        <div>
+          <h3>Trưởng nhóm AI và lập trình viên</h3>
+          <p class="org">Công ty Nội thất GUU&amp;T</p>
+          <p>Dẫn nhóm xây đội AI agent quản lý quy trình làm việc cho kiến trúc sư. Thiết kế và đưa lên thị trường website <a href="https://www.guut.com.vn">guut.com.vn</a> từ đầu tới cuối, kèm backup dữ liệu production hằng tuần.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">09/2025 – 06/2026</p>
+        <div>
+          <h3>Thực tập sinh phần mềm</h3>
+          <p class="org">Khoa Trang bị, Bệnh viện Trung ương Quân đội 108</p>
+          <p>Xây website quản lý vật tư y tế với backend Go (Gin) và MySQL, làm việc trực tiếp với API và database nội bộ.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">08/2023 – 02/2027</p>
+        <div>
+          <h3>Cử nhân Trí tuệ nhân tạo</h3>
+          <p class="org">Trường Đại học Công nghệ, ĐHQG Hà Nội</p>
+          <p>GPA 3,2. Chung kết top 10% NAVER Vietnam AI Hackathon 2025, giải khuyến khích UET Makathon.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section wrap" id="ky-nang" aria-labelledby="skill-title">
+    <header class="section-head">
+      <h2 id="skill-title">Công cụ hằng ngày</h2>
+    </header>
+    <dl class="skills">
+      <div class="skill-main"><dt>AI / ML</dt><dd>Python, PyTorch, TensorFlow, Hugging Face Transformers, DINOv2, YOLOv8, ConvNeXt, FaceNet, PhoBERT, PaddleOCR, OpenCV, scikit-learn</dd></div>
+      <div class="skill-main"><dt>LLM và agent</dt><dd>Claude API, Qwen, tool calling, thiết kế agent cho quy trình nghiệp vụ, TTS, diffusion</dd></div>
+      <div><dt>Backend và vận hành</dt><dd>FastAPI, Celery, Redis, PostgreSQL, Go, Spring Boot, Playwright, Docker, GitHub Actions</dd></div>
+      <div><dt>Dữ liệu</dt><dd>Airflow, Iceberg, Trino, MinIO, NebulaGraph</dd></div>
+      <div><dt>Frontend</dt><dd>React, TypeScript, Vite, Tailwind CSS</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="contact" id="lien-he">
+  <div class="wrap">
+    <h2>Cần đưa AI vào vận hành thật?</h2>
+    <p class="contact-email"><a href="mailto:hongphucnguyentrong@gmail.com">hongphucnguyentrong@gmail.com</a></p>
+    <ul class="contact-list">
+      <li><a href="tel:0943914498">0943 914 498</a></li>
+      <li><a href="https://github.com/Hongphuc05">github.com/Hongphuc05</a></li>
+      <li><a href="Hongphuc_cv.pdf" download>CV dạng PDF</a></li>
+    </ul>
+    <p class="fine">© 2026 Nguyễn Trọng Hồng Phúc</p>
+  </div>
+</footer>
 </body>
 </html>

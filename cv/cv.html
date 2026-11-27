@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Nguyễn Trọng Hồng Phúc — AI Engineer CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 13mm 14mm; }
+  :root { --ink:#17212B; --muted:#59636B; --cobalt:#2B47C9; --amber:#B9780A; --rule:#CBD1CB; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 9.3pt/1.42 "IBM Plex Sans", sans-serif; color: var(--ink); }
+  a { color: var(--cobalt); text-decoration: none; }
+  h1 { font: 700 25pt/1 "Bricolage Grotesque", sans-serif; letter-spacing: -.02em; }
+  h2 { font: 700 11.5pt/1.2 "Bricolage Grotesque", sans-serif; color: var(--cobalt);
+       border-bottom: 1px solid var(--rule); padding-bottom: 2pt; margin: 11pt 0 6pt; }
+  h3 { font: 600 10pt/1.3 "IBM Plex Sans", sans-serif; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 12pt; }
+  .role { font: 600 11.5pt "Bricolage Grotesque", sans-serif; margin-top: 4pt; }
+  .contact { text-align: right; color: var(--muted); line-height: 1.55; }
+  .summary { margin-top: 8pt; max-width: 100%; }
+  .item { margin-bottom: 7pt; break-inside: avoid; }
+  .head { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .when { color: var(--muted); white-space: nowrap; font-size: 8.8pt; }
+  .sub { color: var(--muted); font-style: italic; }
+  .live { color: var(--amber); font-weight: 600; font-style: normal; }
+  ul { padding-left: 12pt; margin-top: 2pt; }
+  li { margin-bottom: 1.5pt; }
+  .stack { color: var(--muted); font-size: 8.6pt; margin-top: 1pt; }
+  .skills { display: grid; grid-template-columns: 9.5em 1fr; gap: 2.5pt 8pt; }
+  .skills dt { font-weight: 600; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16pt; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Nguyễn Trọng Hồng Phúc</h1>
+    <p class="role">AI Engineer · LLM agents, Computer Vision, NLP</p>
+  </div>
+  <p class="contact">
+    0943 914 498<br>
+    <a href="mailto:hongphucnguyentrong@gmail.com">hongphucnguyentrong@gmail.com</a><br>
+    <a href="https://github.com/Hongphuc05">github.com/Hongphuc05</a><br>
+    <a href="https://my-cv-brown-tau.vercel.app">my-cv-brown-tau.vercel.app</a> · Hà Nội
+  </p>
+</header>
+
+<p class="summary">Sinh viên năm cuối ngành Trí tuệ nhân tạo (UET – ĐHQGHN) đã đưa nhiều hệ thống AI vào vận hành thật:
+AI agent điều phối quy trình cho đội design outsource của Printerval, agent so khớp ảnh trùng bằng DINOv2 chạy trên GPU của nhân viên,
+pipeline sản xuất phim hoạt hình bằng LLM + TTS + diffusion, và hệ thống phát hiện gian lận hoá đơn trên đồ thị.
+Nền tảng ML vững từ các dự án tự xây Transformer, fine-tune ConvNeXt, YOLOv8/FaceNet và PhoBERT.
+Mục tiêu: AI Engineer thiết kế, triển khai và vận hành hệ thống thông minh ở môi trường production.</p>
+
+<h2>Hệ thống AI đang vận hành</h2>
+
+<div class="item">
+  <div class="head"><h3>Tacahu Ops — AI agent điều phối đơn design cho đội outsource Printerval</h3><span class="when">09/2026 – nay</span></div>
+  <p class="sub"><span class="live">Production</span>, tự host trên VPS · <a href="https://github.com/Hongphuc05/pinterva-manager">Hongphuc05/pinterva-manager</a> · 480+ commit</p>
+  <ul>
+    <li>Thiết kế và vận hành một mình hệ thống thay quy trình thủ công: crawl job từ Printerval (HTTP API, Playwright fallback), phân loại, phân công designer, nhận bài, đồng bộ trạng thái hai chiều và xử lý Fix.</li>
+    <li>Xây agent so khớp ảnh trùng bằng <b>DINOv2</b> (Hugging Face): chạy trên GPU/CPU máy nhân viên Support, nhận job qua lease, chỉ tải phần ảnh mới, chỉ nói chuyện với API qua HTTPS bằng token cấp theo thiết bị; VPS không cần cài torch.</li>
+    <li>Máy trạng thái đơn hàng 8 state với idempotency, optimistic concurrency và audit; worker Celery tách queue tuần tự cho các lệnh ghi ra Printerval.</li>
+    <li>Bot Telegram báo việc/Fix cho designer theo template lưu DB; đọc chat QC của Printerval để lấy lý do Fix; backup định kỳ sang Google Sheets.</li>
+  </ul>
+  <p class="stack">FastAPI · SQLAlchemy/Alembic · PostgreSQL · Redis · Celery · Playwright · DINOv2/PyTorch · React 19 + TypeScript + Tailwind · Docker Compose · GitHub Actions · Cloudflare Tunnel</p>
+</div>
+
+<div class="item">
+  <div class="head"><h3>Mùa Không Nắng / The Sunless Age — pipeline phim hoạt hình sinh bằng AI</h3><span class="when">11/2026 – nay</span></div>
+  <p class="sub"><span class="live">Đang phát hành</span> · series dọc 9:16, 10–13 phút/tập, bản Việt và Anh, khán giả vote rẽ nhánh cuối tập</p>
+  <ul>
+    <li>LLM (Claude API) viết và dịch kịch bản theo spec cứng; giọng đọc tiếng Việt bằng <b>VieNeu-TTS</b>; nền cảnh sinh bằng diffusion <b>Z-Image-Turbo</b> (mflux, Apple Silicon); nhân vật rig SVG, dựng hình bằng HyperFrames.</li>
+    <li>Toàn bộ chạy local; Studio dashboard theo dõi tiến độ từng beat, hàng đợi sinh ảnh, chọn giọng theo vai, cache beat để tạm dừng/tiếp tục render, báo cáo token.</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="head"><h3>Phát hiện mua bán lòng vòng (carousel VAT fraud) trên NebulaGraph</h3><span class="when">08/2026</span></div>
+  <p class="sub">Thehegeo – Sở KH&amp;CN Hà Nội · <a href="https://github.com/Hongphuc05/detecting-cheat-by-nebula">Hongphuc05/detecting-cheat-by-nebula</a></p>
+  <ul>
+    <li>Pipeline 7 bước: chuẩn hoá hoá đơn → nạp đồ thị → kiểm Data Contract → dò chu trình → khử trùng lặp → chấm điểm rủi ro → báo cáo + nGQL vẽ sẵn.</li>
+    <li>Trên dữ liệu thật 98 doanh nghiệp / 8.976 hoá đơn: gộp thành 7.945 cạnh, tìm 2.429 chu trình 5 chặng trong ~15 giây, gắn 1.074 cờ đỏ.</li>
+  </ul>
+</div>
+
+<div class="two">
+<div class="item">
+  <div class="head"><h3>3ds Max Platform Extension</h3><span class="when">09/2026 – nay</span></div>
+  <p class="sub">Plugin thương mại · <a href="https://github.com/Hongphuc05/3d-max">Hongphuc05/3d-max</a></p>
+  <ul>
+    <li>Nhúng web platform thư viện nội thất vào 3ds Max 2022 qua host C#/.NET 4.8 + WebView2.</li>
+    <li>Bridge JS ↔ MAXScript có kiểu, request/response theo id, allowlist hai phía, kiểm origin; đóng gói thành một file cài <code>.exe</code>.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="head"><h3>Smart Schedule — AI Calendar</h3><span class="when">09/2026 – nay</span></div>
+  <p class="sub">Đang phát triển</p>
+  <ul>
+    <li>OCR thời khoá biểu (OpenCV + PaddleOCR PP-OCRv5) thành lịch lặp, luôn qua bước người dùng duyệt.</li>
+    <li>Trợ lý Qwen thao tác lịch chỉ qua tool calling; xếp lịch bằng scheduler deterministic (OR-Tools), không giao cho LLM.</li>
+  </ul>
+</div>
+</div>
+
+<h2>Kinh nghiệm làm việc</h2>
+
+<div class="item">
+  <div class="head"><h3>Kỹ sư dữ liệu — Công ty TNHH Thehegeo, Sở KH&amp;CN Hà Nội</h3><span class="when">02/2026 – nay</span></div>
+  <ul>
+    <li>Thiết kế và triển khai Event-Driven Data Lakehouse (Bronze – Silver – Gold) bằng Apache Iceberg, Airflow, MinIO, EventBridge để tự động xử lý tờ khai BCTC và dữ liệu hoá đơn.</li>
+    <li>Dùng NebulaGraph (nGQL) dựng mạng quan hệ doanh nghiệp, kết hợp nhãn AI phát hiện giao dịch bất thường và hoá đơn khống; tối ưu truy vấn bằng Redis cache và compaction.</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="head"><h3>Trưởng nhóm AI &amp; lập trình viên — Công ty Nội thất GUU&amp;T</h3><span class="when">12/2025 – 07/2026</span></div>
+  <ul>
+    <li>Dẫn dắt nhóm xây đội AI agent quản lý quy trình làm việc cho kiến trúc sư, thay các bước nghiệp vụ thủ công.</li>
+    <li>Thiết kế và đưa lên thị trường website công ty từ đầu đến cuối: <a href="https://www.guut.com.vn">guut.com.vn</a>, kèm backup dữ liệu production tự động hằng tuần.</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="head"><h3>Thực tập sinh phần mềm — Khoa Trang bị, Bệnh viện TWQĐ 108</h3><span class="when">09/2025 – 06/2026</span></div>
+  <ul>
+    <li>Xây website quản lý vật tư y tế; backend Go (Gin) + MySQL, làm việc trực tiếp với API và database nội bộ bệnh viện.</li>
+  </ul>
+</div>
+
+<h2>Dự án nghiên cứu AI / ML</h2>
+
+<div class="item">
+  <div class="head"><h3>Dịch máy Anh – Việt cho y tế (Transformer 90,5M tham số)</h3><span class="when"><a href="https://github.com/moimoi05/ENGLISH-VIETNAMESE-TRANSLATION-FOR-MEDICAL-PURPOSES">GitHub</a></span></div>
+  <p>Tự cài đặt Transformer từ đầu (không dùng lớp Transformer dựng sẵn); huấn luyện baseline trên dữ liệu phổ thông, tự thu thập dữ liệu song ngữ y tế rồi fine-tune chuyên biệt.</p>
+</div>
+<div class="item">
+  <div class="head"><h3>Nhận diện, quản lý học sinh lên xuống xe đưa đón</h3><span class="when"><a href="https://github.com/thangtrandoan/thptht_AI">GitHub</a></span></div>
+  <p>YOLOv8 phát hiện người, FaceNet (MTCNN + InceptionResnetV1) nhận diện học sinh/người lạ; backend gửi danh sách lên website nhà trường.</p>
+</div>
+<div class="item">
+  <div class="head"><h3>Phân tích chủ đề và cảm xúc văn bản tiếng Việt</h3><span class="when"><a href="https://github.com/Hongphuc05/demo-web">GitHub</a></span></div>
+  <p>PhoBERT trên ~20 GB văn bản; threshold tuning cho dữ liệu mất cân bằng nặng giữa các nhãn.</p>
+</div>
+<div class="item">
+  <div class="head"><h3>Phát hiện đối tượng trong ảnh</h3><span class="when"><a href="https://github.com/Hongphuc05/object-detection">GitHub</a></span></div>
+  <p>Kiến trúc dựa trên YOLOv3, backbone fine-tune từ ConvNeXt; huấn luyện trên hai bộ dữ liệu phát hiện đối tượng lớn.</p>
+</div>
+
+<h2>Kỹ năng</h2>
+<dl class="skills">
+  <dt>AI / ML</dt><dd>Python, PyTorch, TensorFlow, Hugging Face Transformers, DINOv2, YOLOv8, ConvNeXt, FaceNet, PhoBERT, PaddleOCR, OpenCV, scikit-learn, NumPy, Pandas</dd>
+  <dt>LLM &amp; agent</dt><dd>Claude API, Qwen, tool/function calling, thiết kế AI agent cho quy trình nghiệp vụ, TTS (VieNeu), diffusion (Z-Image-Turbo/mflux)</dd>
+  <dt>Backend &amp; vận hành</dt><dd>FastAPI, Celery, Redis, PostgreSQL, SQLAlchemy/Alembic, Go (Gin), Spring Boot, Playwright, Docker Compose, GitHub Actions, Cloudflare Tunnel</dd>
+  <dt>Dữ liệu</dt><dd>Airflow, Apache Iceberg, Trino, MinIO, NebulaGraph (nGQL), MySQL</dd>
+  <dt>Frontend</dt><dd>React, TypeScript, Vite, Tailwind CSS</dd>
+</dl>
+
+<h2>Học vấn &amp; thành tích</h2>
+<div class="item">
+  <div class="head"><h3>Trường Đại học Công nghệ – ĐHQGHN, ngành Trí tuệ nhân tạo</h3><span class="when">08/2023 – 02/2027</span></div>
+  <p>GPA 3,2 · Chung kết (top 10%) NAVER Vietnam AI Hackathon 2025 · Giải khuyến khích UET Makathon</p>
+</div>
+</body>
+</html>
