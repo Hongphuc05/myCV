@@ -7,19 +7,6 @@ const attrs = ['alt', 'aria-label'].flatMap((name) =>
   [...document.querySelectorAll(`[data-en-${name}]`)].map((el) => [el, name, el.getAttribute(name), el.getAttribute(`data-en-${name}`)]));
 let lang = 'vi';
 
-// Split the statement into words so each can light up on scroll (CSS does the animation).
-function splitWords() {
-  for (const el of document.querySelectorAll('[data-words]')) {
-    const words = el.textContent.trim().split(/\s+/).map((w) => {
-      const s = document.createElement('span');
-      s.className = 'w';
-      s.textContent = w;
-      return s;
-    });
-    el.replaceChildren(...words.flatMap((s, i) => (i ? [' ', s] : [s])));
-  }
-}
-
 function motionLabel() {
   const paused = root.classList.contains('is-paused');
   toggle.textContent = lang === 'en'
@@ -36,8 +23,8 @@ function setLang(next) {
   for (const [el, name, vi, english] of attrs) el.setAttribute(name, en ? english : vi);
   langButton.textContent = en ? 'VI' : 'EN';
   langButton.setAttribute('aria-label', en ? 'Chuyển sang tiếng Việt' : 'Switch to English');
-  splitWords();
   motionLabel();
+  for (const el of document.querySelectorAll('[data-count]')) el.textContent = Number(el.dataset.count).toLocaleString(en ? 'en-US' : 'vi-VN');
 }
 
 // Storage can throw (private mode, blocked cookies); the toggle must still work.
@@ -54,7 +41,7 @@ langButton.addEventListener('click', () => {
   store.set(lang);
 });
 
-// Pause control for the auto-running motion (marquee, swaying badge). WCAG 2.2.2.
+// Pause control for the looping illustrations. WCAG 2.2.2.
 if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
   toggle.hidden = false;
   toggle.addEventListener('click', () => {
@@ -62,3 +49,37 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
     motionLabel();
   });
 }
+
+// Reveal once, play loops only while on screen, count the metrics up, mark the current nav item.
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const watch = (selector, options, handle) => {
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => handle(e, io)), options);
+  document.querySelectorAll(selector).forEach((el) => io.observe(el));
+};
+watch('.reveal', { rootMargin: '0px 0px -8% 0px' }, (e, io) => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in');
+  io.unobserve(e.target);
+});
+watch('.live', {}, (e) => e.target.classList.toggle('playing', e.isIntersecting));
+if (!calm) {
+  watch('[data-count]', { threshold: 1 }, (e, io) => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    const end = Number(e.target.dataset.count);
+    const start = performance.now();
+    const tick = (now) => {
+      const k = Math.max(0, Math.min(1, (now - start) / 1200));
+      e.target.textContent = Math.round(end * (1 - (1 - k) ** 3)).toLocaleString(lang === 'en' ? 'en-US' : 'vi-VN');
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+}
+watch('section[id], footer[id]', { rootMargin: '-45% 0px -54% 0px' }, (e) => {
+  if (!e.isIntersecting) return;
+  document.querySelectorAll('.nav ul a').forEach((a) => {
+    if (a.hash === `#${e.target.id}`) a.setAttribute('aria-current', 'true');
+    else a.removeAttribute('aria-current');
+  });
+});

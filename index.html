@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hồng Phúc — AI Engineer</title>
-<meta name="description" content="Nguyễn Trọng Hồng Phúc — AI Engineer tại Hà Nội. AI agent, computer vision và NLP đang vận hành trong production: Tacahu Ops cho Printerval, phát hiện gian lận hoá đơn trên đồ thị.">
-<meta property="og:title" content="Hồng Phúc — AI Engineer">
-<meta property="og:description" content="AI agent, computer vision và NLP đang chạy thật trong production.">
+<title>Nguyễn Trọng Hồng Phúc — AI Engineer</title>
+<meta name="description" content="AI Engineer tại Hà Nội: thị giác máy tính, NLP, AI agent và các sản phẩm đang vận hành thực tế.">
+<meta property="og:title" content="Nguyễn Trọng Hồng Phúc — AI Engineer">
+<meta property="og:description" content="Thị giác máy tính, NLP, AI agent và sản phẩm đang vận hành thực tế.">
 <meta property="og:image" content="https://my-cv-brown-tau.vercel.app/assets/portrait.jpg">
-<meta name="theme-color" content="#0B0B0F">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B0B0F'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='900' font-size='15' fill='%23C9B8FF' text-anchor='middle'%3EHP%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#1226A8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231226A8'/%3E%3Cpath d='M5 11V5h6M21 5h6v6M27 21v6h-6M11 27H5v-6' fill='none' stroke='%23FFD60A' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap&subset=vietnamese">
-<link rel="preload" as="image" href="assets/portrait.jpg" fetchpriority="high">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
 <script src="script.js" defer></script>
 </head>
 <body>
@@ -24,313 +24,200 @@
   <nav class="nav wrap" aria-label="Chính" data-en-aria-label="Main">
     <a class="logo" href="#top" aria-label="Về đầu trang" data-en-aria-label="Back to top">HP</a>
     <ul>
-      <li><a href="#ve-toi" data-en="About">Về tôi</a></li>
-      <li><a href="#nen-tang" data-en="Research">Nghiên cứu</a></li>
-      <li><a href="#du-an" data-en="Projects">Dự án</a></li>
+      <li><a href="#san-pham" data-en="Products">Sản phẩm</a></li>
+      <li><a href="#chuyen-mon" data-en="Expertise">Chuyên môn</a></li>
+      <li><a href="#kinh-nghiem" data-en="Experience">Kinh nghiệm</a></li>
+      <li><a href="#ky-nang" data-en="Skills">Kỹ năng</a></li>
       <li><a href="#lien-he" data-en="Contact">Liên hệ</a></li>
     </ul>
     <button class="lang" type="button" hidden>EN</button>
-    <a class="pill pill-small" href="Hongphuc_cv.pdf" download data-en="Download CV">Tải CV</a>
+    <a class="btn btn-small" href="Hongphuc_cv.pdf" download data-en="Download CV">Tải CV</a>
   </nav>
 </header>
 
 <main id="main">
-  <!-- ============ HERO ============ -->
   <section class="hero" id="top">
-    <div class="hero-bg" aria-hidden="true">
-      <div class="grid-lines"></div>
-      <div class="ring ring-1"></div><div class="ring ring-2"></div><div class="ring ring-3"></div>
-      <div class="orbit"></div>
-    </div>
-    <div class="hero-inner wrap">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span>AI Engineer / Production systems</p>
-        <h1><span class="solid" data-en="AI in">Đưa AI ra</span> <span class="outline">production.</span></h1>
-        <p class="hero-lead" data-en="I build AI agents, vision and NLP models, then keep them running for real users. I currently operate the system that coordinates design orders for a Printerval outsourcing team, including a DINOv2 agent that catches duplicate images.">Tôi xây AI agent, mô hình thị giác và NLP, rồi giữ chúng chạy ổn với người dùng thật. Hiện vận hành hệ thống điều phối đơn design cho đội outsource của Printerval, trong đó có agent kiểm ảnh trùng bằng DINOv2.</p>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="role" data-en="AI Engineer based in Hanoi">AI Engineer tại Hà Nội</p>
+        <h1><span class="line"><span>Nguyễn Trọng</span></span> <span class="line"><span>Hồng Phúc</span></span></h1>
+        <p class="lead" data-en="I build computer vision, language and AI agent systems and put them into real operation: from data and models to backend and deployment.">Tôi phát triển hệ thống thị giác máy tính, xử lý ngôn ngữ và AI agent, rồi đưa chúng vào vận hành thực tế: từ dữ liệu, mô hình đến backend và triển khai.</p>
         <div class="actions">
-          <a class="pill pill-glow" href="#du-an" data-en="See projects <span aria-hidden='true'>↗</span>">Xem dự án <span aria-hidden="true">↗</span></a>
-          <a class="pill" href="#lien-he" data-en="Contact me <span aria-hidden='true'>↗</span>">Liên hệ <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-mark" href="#san-pham" data-en="See products">Xem sản phẩm</a>
+          <a class="btn btn-line" href="#lien-he" data-en="Get in touch">Liên hệ</a>
         </div>
       </div>
-
-      <div class="badge-wrap">
-        <div class="lanyard" aria-hidden="true"></div>
-        <figure class="badge motion">
-          <div class="badge-top"><span>HP / Identity</span><span>2026</span></div>
-          <img src="assets/portrait.jpg" alt="Chân dung Nguyễn Trọng Hồng Phúc" data-en-alt="Portrait of Nguyen Trong Hong Phuc" width="626" height="720" fetchpriority="high">
-          <figcaption>
-            <span class="badge-rule"></span>
-            <strong>Nguyễn Trọng<br>Hồng Phúc</strong>
-            <span>AI Engineer / UET – VNU</span>
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-    <dl class="hero-facts wrap">
-      <div><dt>Python / PyTorch</dt><dd>Stack</dd></div>
-      <div><dt>Agent + Vision + NLP</dt><dd data-en="Focus">Trọng tâm</dd></div>
-      <div><dt data-en="Hanoi, Vietnam">Hà Nội, Việt Nam</dt><dd data-en="Based in">Nơi làm việc</dd></div>
-    </dl>
-  </section>
-
-  <!-- ============ MARQUEE ============ -->
-  <section class="marquee" aria-label="Ảnh từ các sản phẩm" data-en-aria-label="Images from products">
-    <div class="track motion">
-      <div class="tiles">
-        <img src="assets/guut-1.jpg" alt="Trang chủ website guut.com.vn" data-en-alt="Home page of guut.com.vn" width="1200" height="750" loading="lazy">
-        <img class="tall" src="assets/max-panel.jpg" alt="Panel Design Library trong plugin 3ds Max" data-en-alt="Design Library panel of the 3ds Max plugin" width="480" height="760" loading="lazy">
-        <img src="assets/school-bus.jpg" alt="Camera nhận diện học sinh lên xe đưa đón" data-en-alt="Camera recognising students boarding a school bus" width="1400" height="706" loading="lazy">
-        <img src="assets/guut-4.jpg" alt="Mục dịch vụ trên guut.com.vn" data-en-alt="Services section on guut.com.vn" width="1200" height="750" loading="lazy">
-        <img src="assets/guut-3.jpg" alt="Trang giới thiệu trên guut.com.vn" data-en-alt="About section on guut.com.vn" width="1200" height="750" loading="lazy">
-      </div>
-      <div class="tiles" aria-hidden="true">
-        <img src="assets/guut-1.jpg" alt="" width="1200" height="750" loading="lazy">
-        <img class="tall" src="assets/max-panel.jpg" alt="" width="480" height="760" loading="lazy">
-        <img src="assets/school-bus.jpg" alt="" width="1400" height="706" loading="lazy">
-        <img src="assets/guut-4.jpg" alt="" width="1200" height="750" loading="lazy">
-        <img src="assets/guut-3.jpg" alt="" width="1200" height="750" loading="lazy">
-      </div>
+      <figure class="viewport">
+        <img src="assets/portrait.jpg" alt="Chân dung Nguyễn Trọng Hồng Phúc" data-en-alt="Portrait of Nguyen Trong Hong Phuc" width="720" height="900" fetchpriority="high">
+        <span class="scan" aria-hidden="true"></span>
+        <span class="bbox" aria-hidden="true"><span class="tag">ai_engineer <b>0.99</b></span></span>
+      </figure>
     </div>
   </section>
 
-  <!-- ============ ABOUT ============ -->
-  <section class="about" id="ve-toi" aria-labelledby="about-title">
+  <section class="section" id="san-pham" aria-labelledby="h-products">
     <div class="wrap">
-      <div class="about-top"><span>Nguyễn Trọng Hồng Phúc</span><span data-en="Hanoi, Vietnam">Hà Nội, Việt Nam</span></div>
-      <h2 class="mega mega-silver" id="about-title" data-en="About">Về tôi</h2>
-      <p class="statement" data-words data-en="I'm Hong Phuc, a final-year Artificial Intelligence student. I like taking models out of the notebook and into a workflow with real users, real data and real bugs.">Tôi là Hồng Phúc, sinh viên năm cuối ngành Trí tuệ nhân tạo. Tôi thích đưa mô hình ra khỏi notebook và đặt nó vào một quy trình có người dùng thật, dữ liệu thật và lỗi thật.</p>
-      <p class="about-sub" data-en="From a DINOv2 image-matching agent running on staff GPUs, to timetable OCR, to invoice graphs that expose tax fraud. I own the path from data and model to a system that stays up.">Từ agent so khớp ảnh bằng DINOv2 chạy trên GPU của nhân viên, tới OCR thời khoá biểu, tới đồ thị hoá đơn tìm gian lận thuế. Tôi chịu trách nhiệm từ dữ liệu, mô hình tới lúc hệ thống chạy ổn định.</p>
-      <div class="actions actions-center">
-        <a class="pill pill-glow" href="#lien-he" data-en="Contact me <span aria-hidden='true'>↗</span>">Liên hệ <span aria-hidden="true">↗</span></a>
-        <a class="pill" href="Hongphuc_cv.pdf" download data-en="Download CV <span aria-hidden='true'>↗</span>">Tải CV <span aria-hidden="true">↗</span></a>
-      </div>
-
-      <dl class="edu">
-        <div class="edu-school"><dt data-en="Education / 2023 — Feb 2027">Học vấn / 2023 — 02/2027</dt><dd data-en="VNU University of Engineering and Technology">Trường Đại học Công nghệ — ĐHQG Hà Nội</dd></div>
-        <div><dt data-en="Major">Chuyên ngành</dt><dd data-en="Artificial Intelligence">Trí tuệ nhân tạo</dd></div>
-        <div><dt>GPA</dt><dd class="gpa">3.2</dd></div>
-      </dl>
-
-      <ol class="jobs">
-        <li>
-          <p class="job-when" data-en="Data engineer / Feb 2026 — present">Kỹ sư dữ liệu / 02/2026 — nay</p>
-          <h3 data-en="<span class='initials' aria-hidden='true'>TG</span>Thehegeo — Hanoi Dept. of Science &amp; Technology"><span class="initials" aria-hidden="true">TG</span>Thehegeo — Sở KH&amp;CN Hà Nội</h3>
-          <p data-en="Event-driven data lakehouse (Iceberg, Airflow, MinIO) for financial filings and invoices. A NebulaGraph company-relationship network combined with AI labels to find abnormal transactions.">Event-Driven Data Lakehouse (Iceberg, Airflow, MinIO) cho tờ khai BCTC và hoá đơn. NebulaGraph dựng mạng quan hệ doanh nghiệp, kết hợp nhãn AI tìm giao dịch bất thường.</p>
-        </li>
-        <li>
-          <p class="job-when" data-en="AI team lead / Dec 2025 — Jul 2026">Trưởng nhóm AI / 12/2025 — 07/2026</p>
-          <h3 data-en="<span class='initials' aria-hidden='true'>GT</span>GUU&amp;T Interiors"><span class="initials" aria-hidden="true">GT</span>Nội thất GUU&amp;T</h3>
-          <p data-en="Led a team building AI agents that manage architects' workflows. Designed and launched <a href='https://www.guut.com.vn'>guut.com.vn</a> end to end.">Dẫn nhóm xây đội AI agent quản lý quy trình cho kiến trúc sư. Thiết kế và đưa lên thị trường <a href="https://www.guut.com.vn">guut.com.vn</a> từ đầu tới cuối.</p>
-        </li>
-        <li>
-          <p class="job-when" data-en="Software intern / Sep 2025 — Jun 2026">Thực tập phần mềm / 09/2025 — 06/2026</p>
-          <h3 data-en="<span class='initials' aria-hidden='true'>108</span>Military Central Hospital 108"><span class="initials" aria-hidden="true">108</span>Bệnh viện TWQĐ 108</h3>
-          <p data-en="Medical supply management website for the Equipment Department, Go (Gin) + MySQL backend, working directly with the hospital's internal APIs and database.">Website quản lý vật tư y tế cho Khoa Trang bị, backend Go (Gin) + MySQL, làm việc trực tiếp với API và database nội bộ.</p>
-        </li>
-      </ol>
-
-      <p class="note" data-en="Awards: NAVER Vietnam AI Hackathon 2025 finalist (top 10%), UET Makathon consolation prize.">Thành tích: chung kết top 10% NAVER Vietnam AI Hackathon 2025, giải khuyến khích UET Makathon.</p>
-
-      <h3 class="toolkit-title" data-en="Daily toolkit">Công cụ hằng ngày</h3>
-      <ul class="toolkit">
-        <li class="hot">PyTorch</li><li class="hot">Hugging Face</li><li class="hot">DINOv2</li><li class="hot">YOLOv8</li><li class="hot">PhoBERT</li><li class="hot">OpenCV</li><li class="hot">Claude API</li><li class="hot">RapidOCR</li>
-        <li>FastAPI</li><li>Celery</li><li>PostgreSQL</li><li>Redis</li><li>Playwright</li><li>Docker</li><li>Airflow</li><li>Iceberg</li><li>NebulaGraph</li><li>Go</li><li>React</li><li>TypeScript</li>
-      </ul>
+      <header class="head">
+        <h2 id="h-products" class="framed reveal" data-en="Products in the real world">Sản phẩm thực tế</h2>
+        <p data-en="Systems built for specific users and real business workflows.">Hệ thống được xây cho người dùng và quy trình nghiệp vụ cụ thể.</p>
+      </header>
+      
+      <article class="product" aria-labelledby="p-tacahu">
+        <div class="product-text reveal">
+          <p class="status on" data-en="In production">Đang vận hành</p>
+          <h3 id="p-tacahu">Tacahu Ops</h3>
+          <p class="tagline" data-en="Design-order operations platform for a Printerval outsourcing team">Nền tảng điều phối đơn thiết kế cho đội outsource của Printerval</p>
+          <dl class="brief"><div><dt data-en="Context">Bối cảnh</dt><dd data-en="Intake, assignment and duplicate checks were manual and hard to track.">Quy trình nhận đơn, chia việc và kiểm ảnh trùng được làm thủ công, khó theo dõi.</dd></div><div><dt data-en="Solution">Giải pháp</dt><dd data-en="Manages the full order life cycle with a DINOv2 image-matching agent and two-way Printerval sync.">Quản lý trọn vòng đời đơn hàng, tích hợp agent so khớp ảnh DINOv2 và đồng bộ hai chiều với Printerval.</dd></div><div><dt data-en="Role">Vai trò</dt><dd data-en="Designed, built and operate the whole system; 480+ commits.">Thiết kế, phát triển và vận hành toàn bộ hệ thống; hơn 480 commit.</dd></div></dl>
+          <ul class="chips"><li>DINOv2</li><li>FastAPI</li><li>Celery</li><li>Redis</li><li>PostgreSQL</li><li>Playwright</li><li>React</li><li>Docker</li></ul>
+          <a class="more" href="https://github.com/Hongphuc05/pinterva-manager" data-en="View source">Xem mã nguồn</a>
+        </div>
+        <figure class="visual reveal live"><ol class="pipe"><li><b data-en="Order intake">Thu thập đơn</b><span data-en="Printerval API, Playwright fallback">Printerval API, Playwright dự phòng</span></li><li class="is-ai"><b data-en="Duplicate check">Kiểm ảnh trùng</b><span data-en="DINOv2 on Support staff GPUs">DINOv2 trên GPU máy Support</span></li><li><b data-en="Assignment">Phân công</b><span data-en="Dashboard and Telegram">Dashboard và Telegram</span></li><li><b data-en="Submission">Nộp bài</b><span data-en="Link and mockup, pushed to Printerval">Link và mockup, đẩy lên Printerval</span></li><li><b data-en="Review">Kiểm duyệt</b><span data-en="Tracks QC, reopens revisions">Theo dõi QC, mở lại vòng sửa</span></li></ol></figure>
+      </article>
+      <article class="product" aria-labelledby="p-guut">
+        <div class="product-text reveal">
+          <p class="status on" data-en="Live">Đang hoạt động</p>
+          <h3 id="p-guut">GUU&amp;T Design</h3>
+          <p class="tagline" data-en="Brand website for an interior design company">Website thương hiệu cho công ty thiết kế nội thất</p>
+          <dl class="brief"><div><dt data-en="Context">Bối cảnh</dt><dd data-en="The company needed a channel to show projects and services and receive enquiries.">Công ty cần một kênh giới thiệu dự án, dịch vụ và tiếp nhận yêu cầu khách hàng.</dd></div><div><dt data-en="Solution">Giải pháp</dt><dd data-en="A site with content administration and automated weekly production backups.">Website có trang quản trị nội dung, sao lưu dữ liệu production tự động hằng tuần.</dd></div><div><dt data-en="Role">Vai trò</dt><dd data-en="Designed and launched it end to end.">Thiết kế và triển khai từ đầu đến cuối.</dd></div></dl>
+          <ul class="chips"><li>Web</li><li>Content admin</li><li>Backup automation</li></ul>
+          <a class="more" href="https://www.guut.com.vn" data-en="Visit website">Truy cập website</a>
+        </div>
+        <figure class="visual reveal live"><div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>guut.com.vn</span></div>
+<div class="browser-view"><div class="pan">
+<img src="assets/guut-1.jpg" alt="Trang chủ guut.com.vn" data-en-alt="guut.com.vn home page" width="1200" height="750" loading="lazy">
+<img src="assets/guut-3.jpg" alt="Phần giới thiệu thương hiệu" data-en-alt="Brand introduction section" width="1200" height="750" loading="lazy">
+<img src="assets/guut-4.jpg" alt="Phần dịch vụ chính" data-en-alt="Main services section" width="1200" height="750" loading="lazy">
+</div></div></div></figure>
+      </article>
+      <article class="product" aria-labelledby="p-bv">
+        <div class="product-text reveal">
+          <p class="status " data-en="Built for a hospital">Dự án thực tế tại bệnh viện</p>
+          <h3 id="p-bv" data-en="Medical Supply Management">Quản lý vật tư y tế</h3>
+          <p class="tagline" data-en="System for the Equipment Department, 108 Military Central Hospital">Hệ thống cho Khoa Trang bị, Bệnh viện Trung ương Quân đội 108</p>
+          <dl class="brief"><div><dt data-en="Context">Bối cảnh</dt><dd data-en="Consumable forecasting, ordering and invoicing across many departments.">Quản lý dự trù, đặt hàng và hoá đơn vật tư tiêu hao của nhiều khoa phòng.</dd></div><div><dt data-en="Solution">Giải pháp</dt><dd data-en="Go and MySQL backend with approvals, invoice reconciliation, VINMES integration and a Gemini assistant.">Backend Go và MySQL với luồng phê duyệt, đối soát hoá đơn, tích hợp VINMES và trợ lý Gemini.</dd></div><div><dt data-en="Role">Vai trò</dt><dd data-en="Software intern on the project team.">Thực tập sinh phần mềm trong nhóm dự án.</dd></div></dl>
+          <ul class="chips"><li>Go / Gin</li><li>MySQL</li><li>WebSocket</li><li>VINMES</li><li>Gemini</li></ul>
+          <a class="more" href="https://github.com/Hongphuc05/bv108-consumables-management-backend" data-en="View source">Xem mã nguồn</a>
+        </div>
+        <figure class="visual reveal live"><ol class="pipe"><li><b data-en="Forecast">Dự trù</b><span data-en="Departments submit demand">Khoa phòng lập nhu cầu</span></li><li><b data-en="Approval">Phê duyệt</b><span data-en="Role-based permissions">Phân quyền theo vai trò</span></li><li><b data-en="Purchasing">Đặt hàng</b><span data-en="PDF export, supplier mail, VINMES">Xuất PDF, gửi nhà cung cấp, VINMES</span></li><li><b data-en="Reconciliation">Đối soát</b><span data-en="Invoices matched against orders">Khớp hoá đơn với đơn hàng</span></li><li><b data-en="Realtime">Thông báo</b><span data-en="Updates over WebSocket">Cập nhật qua WebSocket</span></li></ol></figure>
+      </article>
+      <article class="product" aria-labelledby="p-max">
+        <div class="product-text reveal">
+          <p class="status wip" data-en="Commercial product, being finalised">Sản phẩm thương mại, đang hoàn thiện</p>
+          <h3 id="p-max">3ds Max Extension</h3>
+          <p class="tagline" data-en="Brings a web design library directly into Autodesk 3ds Max">Đưa thư viện thiết kế trên web vào thẳng Autodesk 3ds Max</p>
+          <dl class="brief"><div><dt data-en="Context">Bối cảnh</dt><dd data-en="Designers had to switch between the browser and the modelling tool.">Người thiết kế phải chuyển qua lại giữa trình duyệt và phần mềm dựng hình.</dd></div><div><dt data-en="Solution">Giải pháp</dt><dd data-en="A WebView2 plugin with a guarded JavaScript–MAXScript bridge, shipped as an installer.">Plugin nhúng web qua WebView2, bridge JavaScript và MAXScript có kiểm soát, đóng gói bộ cài.</dd></div><div><dt data-en="Role">Vai trò</dt><dd data-en="Architected and developed the plugin.">Thiết kế kiến trúc và phát triển plugin.</dd></div></dl>
+          <ul class="chips"><li>C# / .NET 4.8</li><li>WebView2</li><li>MAXScript</li><li>Installer</li></ul>
+          <a class="more" href="https://github.com/Hongphuc05/3d-max" data-en="View source">Xem mã nguồn</a>
+        </div>
+        <figure class="visual reveal live"><div class="maxv"><img src="assets/max-panel.jpg" alt="Panel thư viện thiết kế của plugin" data-en-alt="The plugin's design library panel" width="480" height="760" loading="lazy">
+<ol class="pipe"><li><b data-en="Web panel">Web panel</b><span data-en="Sends commands with ids">Gửi lệnh có định danh</span></li><li><b data-en="C# / WebView2 host">Host C# / WebView2</b><span data-en="Checks origin and allowlist">Kiểm origin và allowlist</span></li><li><b data-en="MAXScript">MAXScript</b><span data-en="Builds objects in the scene">Dựng đối tượng trong scene</span></li></ol></div></figure>
+      </article>
     </div>
   </section>
 
-  <!-- ============ RESEARCH (cream) ============ -->
-  <section class="cream" id="nen-tang" aria-labelledby="res-title">
+  <section class="section section-tint" id="chuyen-mon" aria-labelledby="h-research">
     <div class="wrap">
-      <div class="about-top"><span data-en="ML foundations">Nền tảng ML</span><span>Lab / Research</span></div>
-      <h2 class="mega mega-ink" id="res-title" data-en="Research">Nghiên cứu</h2>
-      <p class="cream-lead" data-en="Models I implemented or fine-tuned to understand them from the ground up before putting them into products.">Những mô hình tôi tự cài đặt hoặc fine-tune để hiểu tận gốc, trước khi đem chúng vào sản phẩm.</p>
-      <ol class="rows">
-        <li>
-          <span class="num">01</span>
-          <div class="row-title"><p class="row-kicker" data-en="NLP / Transformer from scratch">NLP / Transformer từ đầu</p><h3 data-en="English–Vietnamese medical MT">Dịch máy y tế Anh – Việt</h3></div>
-          <div class="row-body"><p data-en="Implemented a 90.5M-parameter Transformer from scratch without prebuilt layers. Trained a baseline on general data, then fine-tuned it on a medical bilingual set I collected.">Tự cài đặt Transformer 90,5M tham số, không dùng lớp dựng sẵn. Huấn luyện baseline trên dữ liệu phổ thông rồi fine-tune bằng bộ song ngữ y tế tự thu thập.</p><p class="tags"><a href="https://github.com/moimoi05/ENGLISH-VIETNAMESE-TRANSLATION-FOR-MEDICAL-PURPOSES">GitHub ↗</a><span>PyTorch</span><span>Fine-tuning</span></p></div>
-        </li>
-        <li>
-          <span class="num">02</span>
-          <div class="row-title"><p class="row-kicker">Computer vision</p><h3 data-en="School bus student tracking">Học sinh trên xe đưa đón</h3></div>
-          <div class="row-body"><p data-en="YOLOv8 detects people, FaceNet (MTCNN + InceptionResnetV1) tells students from strangers as they get on and off, and the backend sends the list to the school website.">YOLOv8 phát hiện người, FaceNet (MTCNN + InceptionResnetV1) nhận ra học sinh hay người lạ khi lên xuống xe, backend gửi danh sách lên website nhà trường.</p><p class="tags"><a href="https://github.com/thangtrandoan/thptht_AI">GitHub ↗</a><span>YOLOv8</span><span>FaceNet</span></p></div>
-        </li>
-        <li>
-          <span class="num">03</span>
-          <div class="row-title"><p class="row-kicker" data-en="Vietnamese NLP">NLP tiếng Việt</p><h3 data-en="Topic and sentiment">Chủ đề và cảm xúc</h3></div>
-          <div class="row-body"><p data-en="PhoBERT over roughly 20 GB of text; threshold tuning so the model doesn't skew on heavily imbalanced labels.">PhoBERT trên khoảng 20 GB văn bản; threshold tuning để mô hình không lệch khi các nhãn mất cân bằng nặng.</p><p class="tags"><a href="https://github.com/Hongphuc05/demo-web">GitHub ↗</a><span>PhoBERT</span><span>Imbalanced data</span></p></div>
-        </li>
-        <li>
-          <span class="num">04</span>
-          <div class="row-title"><p class="row-kicker">Object detection</p><h3 data-en="Object detection">Phát hiện đối tượng</h3></div>
-          <div class="row-body"><p data-en="A YOLOv3-based architecture with a fine-tuned ConvNeXt backbone, trained on two large object detection datasets.">Kiến trúc dựa trên YOLOv3 với backbone fine-tune từ ConvNeXt, huấn luyện trên hai bộ dữ liệu phát hiện đối tượng lớn.</p><p class="tags"><a href="https://github.com/Hongphuc05/object-detection">GitHub ↗</a><span>ConvNeXt</span><span>YOLOv3</span></p></div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ============ PROJECTS ============ -->
-  <section class="projects" id="du-an" aria-labelledby="proj-title">
-    <div class="wrap">
-      <div class="about-top"><span>Selected systems / 01 — 05</span><span>AI, data &amp; software</span></div>
-      <h2 class="mega mega-silver" id="proj-title" data-en="Projects">Dự án</h2>
-
-      <div class="cards">
-        <!-- 01 Tacahu -->
-        <article class="card">
-          <header class="card-head">
-            <span class="card-num">01</span>
-            <div>
-              <p class="card-kicker"><span class="live"></span>Production / Printerval outsource team</p>
-              <h3>Tacahu Ops</h3>
-            </div>
-            <a class="pill" href="https://github.com/Hongphuc05/pinterva-manager" data-en="Source code <span aria-hidden='true'>↗</span>">Mã nguồn <span aria-hidden="true">↗</span></a>
-          </header>
-          <div class="card-desc">
-            <p data-en="An AI agent that coordinates the whole life of a design order: pulls jobs from Printerval, checks for duplicate images with DINOv2 on staff GPUs, assigns work, collects submissions, pushes results back to Printerval and reopens the Fix loop when QC rejects. 480+ commits, self-hosted on a VPS.">AI agent điều phối toàn bộ vòng đời đơn design: lấy job từ Printerval, kiểm ảnh trùng bằng DINOv2 trên GPU máy nhân viên, chia việc, nhận bài, đẩy kết quả ngược lên Printerval và mở lại vòng Fix khi QC trả về. Hơn 480 commit, tự host trên VPS.</p>
-            <ul class="chips"><li>DINOv2</li><li>FastAPI</li><li>Celery + Redis</li><li>PostgreSQL</li><li>Playwright</li><li>React 19</li><li>Telegram bot</li></ul>
-          </div>
-          <div class="preview preview-flow">
-            <div class="preview-bar"><span data-en="Life of one order">Luồng một đơn hàng</span><span data-en="Architecture diagram / no real data">Sơ đồ kiến trúc / không chứa dữ liệu thật</span></div>
-            <ol class="flow">
-              <li><b>Printerval</b><span data-en="New design job">Job design mới</span></li>
-              <li><b>Crawl</b><span>HTTP API, Playwright fallback</span></li>
-              <li class="is-ai"><b data-en="DINOv2 dedup">DINOv2 kiểm trùng</b><span data-en="Agent on Support staff's GPU">Agent trên GPU máy Support</span></li>
-              <li><b data-en="Assign">Phân công</b><span>Web + Telegram</span></li>
-              <li><b data-en="Submit">Nộp bài</b><span data-en="Link + mockup to Printerval">Link + mockup lên Printerval</span></li>
-              <li><b>QC / Fix</b><span data-en="Reads QC chat, reopens the loop">Đọc chat QC, mở lại vòng sửa</span></li>
-            </ol>
-            <p class="states"><span>OPEN</span><span>WAITING</span><span>IN_PROGRESS</span><span>QC_PENDING</span><span>REVISION</span><span>DONE</span></p>
+      <header class="head">
+        <h2 id="h-research" class="framed reveal" data-en="AI and data expertise">Chuyên môn AI và dữ liệu</h2>
+        <p data-en="Projects that go deep into models, algorithms and data.">Các dự án đi sâu vào mô hình, thuật toán và dữ liệu.</p>
+      </header>
+      <div class="studies">
+        <article class="study reveal live study-wide" aria-labelledby="s-graph">
+          <div class="study-visual"><svg viewBox="0 0 320 200" aria-hidden="true"><g class="g-dim"><line x1="160" y1="100" x2="268" y2="70"/><line x1="160" y1="100" x2="98" y2="176"/><line x1="160" y1="100" x2="48" y2="72"/><line x1="20" y1="160" x2="98" y2="176"/><line x1="300" y1="150" x2="236" y2="168"/><line x1="300" y1="24" x2="160" y2="22"/></g><path class="g-cycle" pathLength="100" d="M160 22 L268 70 L236 168 L98 176 L48 72 Z"/><g class="g-nodes"><circle cx="160" cy="22" r="9" style="--i:0"/><circle cx="268" cy="70" r="9" style="--i:1"/><circle cx="236" cy="168" r="9" style="--i:2"/><circle cx="98" cy="176" r="9" style="--i:3"/><circle cx="48" cy="72" r="9" style="--i:4"/><circle class="quiet" cx="160" cy="100" r="6"/><circle class="quiet" cx="20" cy="160" r="5"/><circle class="quiet" cx="300" cy="150" r="5"/><circle class="quiet" cx="300" cy="24" r="5"/></g></svg><dl class="metrics"><div><dt data-en="Invoices">Hoá đơn</dt><dd data-count="8976">8.976</dd></div><div><dt data-en="Cycles">Chu trình</dt><dd data-count="2429">2.429</dd></div><div><dt data-en="Red flags">Cờ đỏ</dt><dd data-count="1074">1.074</dd></div></dl></div>
+          <div class="study-text">
+            <p class="area" data-en="Graph analytics">Phân tích đồ thị</p>
+            <h3 id="s-graph" data-en="Circular-trading detection">Phát hiện giao dịch lòng vòng</h3>
+            <p data-en="A 7-step NebulaGraph pipeline that detects suspected VAT-fraud invoice cycles: data-contract validation, cycle search, deduplication and risk scoring.">Pipeline 7 bước trên NebulaGraph để phát hiện chu trình hoá đơn nghi gian lận VAT: kiểm tra Data Contract, dò chu trình, khử trùng lặp và chấm điểm rủi ro.</p>
+            <ul class="chips"><li>NebulaGraph</li><li>nGQL</li><li>Python</li></ul>
+            <a class="more" href="https://github.com/Hongphuc05/detecting-cheat-by-nebula" data-en="View source">Xem mã nguồn</a>
           </div>
         </article>
-
-        <!-- 02 Nebula -->
-        <article class="card">
-          <header class="card-head">
-            <span class="card-num">02</span>
-            <div>
-              <p class="card-kicker">Thehegeo / Graph analytics</p>
-              <h3 data-en="Circular trading">Mua bán lòng vòng</h3>
-            </div>
-            <a class="pill" href="https://github.com/Hongphuc05/detecting-cheat-by-nebula" data-en="Source code <span aria-hidden='true'>↗</span>">Mã nguồn <span aria-hidden="true">↗</span></a>
-          </header>
-          <div class="card-desc">
-            <p data-en="Finds VAT-fraud invoice cycles on NebulaGraph: a 7-step pipeline from invoice CSVs to a risk report and ready-to-draw nGQL. On real data from 98 companies, 8,976 invoices collapse into 7,945 edges.">Dò chu trình hoá đơn gian lận VAT trên NebulaGraph: pipeline 7 bước từ CSV hoá đơn tới báo cáo rủi ro và câu nGQL vẽ sẵn. Trên dữ liệu thật của 98 doanh nghiệp, 8.976 hoá đơn gộp thành 7.945 cạnh.</p>
-            <ul class="chips"><li>NebulaGraph</li><li>nGQL</li><li>Python</li><li>Risk scoring</li></ul>
-          </div>
-          <div class="preview preview-graph">
-            <div class="preview-bar"><span data-en="5-hop cycle">Chu trình 5 chặng</span><span data-en="Illustration">Hình minh hoạ</span></div>
-            <div class="graph-body">
-              <svg viewBox="0 0 400 260" role="img" aria-label="Minh hoạ năm doanh nghiệp mua bán vòng tròn" data-en-aria-label="Illustration of five companies trading in a circle">
-                <g class="edges-dim">
-                  <line x1="60" y1="60" x2="200" y2="40"/><line x1="340" y1="70" x2="300" y2="210"/><line x1="60" y1="60" x2="90" y2="200"/><line x1="200" y1="130" x2="340" y2="70"/><line x1="200" y1="130" x2="90" y2="200"/><line x1="30" y1="140" x2="60" y2="60"/><line x1="370" y1="160" x2="300" y2="210"/>
-                </g>
-                <path class="cycle" d="M200 40 L340 70 L300 210 L150 230 L60 60 Z"/>
-                <g class="nodes">
-                  <circle cx="200" cy="130" r="6"/><circle cx="90" cy="200" r="6"/><circle cx="30" cy="140" r="5"/><circle cx="370" cy="160" r="5"/>
-                </g>
-                <g class="nodes-hot">
-                  <circle cx="200" cy="40" r="9"/><circle cx="340" cy="70" r="9"/><circle cx="300" cy="210" r="9"/><circle cx="150" cy="230" r="9"/><circle cx="60" cy="60" r="9"/>
-                </g>
-              </svg>
-              <dl class="graph-stats">
-                <div><dt data-en="Cycles found">Chu trình tìm thấy</dt><dd data-en="2,429">2.429</dd></div>
-                <div><dt data-en="Red flags (score ≥ 60)">Cờ đỏ (≥ 60 điểm)</dt><dd data-en="1,074">1.074</dd></div>
-                <div><dt data-en="Scan time">Thời gian dò</dt><dd data-en="~15 s">~15 giây</dd></div>
-              </dl>
-            </div>
+        <article class="study reveal live" aria-labelledby="s-mt">
+          <div class="study-visual"><div class="attn" aria-hidden="true"><i style="--a:1.0;--d:0"></i><i style="--a:0.73;--d:1"></i><i style="--a:0.29;--d:2"></i><i style="--a:0.08;--d:3"></i><i style="--a:0.08;--d:4"></i><i style="--a:0.08;--d:5"></i><i style="--a:0.08;--d:6"></i><i style="--a:0.08;--d:7"></i><i style="--a:0.73;--d:0"></i><i style="--a:1.0;--d:1"></i><i style="--a:0.73;--d:2"></i><i style="--a:0.29;--d:3"></i><i style="--a:0.08;--d:4"></i><i style="--a:0.08;--d:5"></i><i style="--a:0.08;--d:6"></i><i style="--a:0.08;--d:7"></i><i style="--a:0.29;--d:0"></i><i style="--a:0.73;--d:1"></i><i style="--a:1.0;--d:2"></i><i style="--a:0.73;--d:3"></i><i style="--a:0.29;--d:4"></i><i style="--a:0.08;--d:5"></i><i style="--a:0.08;--d:6"></i><i style="--a:0.08;--d:7"></i><i style="--a:0.08;--d:0"></i><i style="--a:0.29;--d:1"></i><i style="--a:0.73;--d:2"></i><i style="--a:1.0;--d:3"></i><i style="--a:0.73;--d:4"></i><i style="--a:0.29;--d:5"></i><i style="--a:0.08;--d:6"></i><i style="--a:0.08;--d:7"></i><i style="--a:0.08;--d:0"></i><i style="--a:0.08;--d:1"></i><i style="--a:0.29;--d:2"></i><i style="--a:0.73;--d:3"></i><i style="--a:1.0;--d:4"></i><i style="--a:0.73;--d:5"></i><i style="--a:0.29;--d:6"></i><i style="--a:0.08;--d:7"></i><i style="--a:0.08;--d:0"></i><i style="--a:0.08;--d:1"></i><i style="--a:0.08;--d:2"></i><i style="--a:0.29;--d:3"></i><i style="--a:0.73;--d:4"></i><i style="--a:1.0;--d:5"></i><i style="--a:0.73;--d:6"></i><i style="--a:0.29;--d:7"></i><i style="--a:0.08;--d:0"></i><i style="--a:0.08;--d:1"></i><i style="--a:0.08;--d:2"></i><i style="--a:0.08;--d:3"></i><i style="--a:0.29;--d:4"></i><i style="--a:0.73;--d:5"></i><i style="--a:1.0;--d:6"></i><i style="--a:0.73;--d:7"></i><i style="--a:0.08;--d:0"></i><i style="--a:0.08;--d:1"></i><i style="--a:0.08;--d:2"></i><i style="--a:0.08;--d:3"></i><i style="--a:0.08;--d:4"></i><i style="--a:0.29;--d:5"></i><i style="--a:0.73;--d:6"></i><i style="--a:1.0;--d:7"></i></div></div>
+          <div class="study-text">
+            <p class="area" data-en="Natural language processing">Xử lý ngôn ngữ tự nhiên</p>
+            <h3 id="s-mt" data-en="English–Vietnamese medical translation">Dịch máy Anh – Việt chuyên ngành y tế</h3>
+            <p data-en="A 90.5M-parameter Transformer implemented from scratch, pre-trained on general data and fine-tuned on a self-collected medical bilingual corpus.">Cài đặt Transformer 90,5 triệu tham số từ đầu, huấn luyện baseline trên dữ liệu phổ thông rồi fine-tune bằng bộ song ngữ y tế tự thu thập.</p>
+            <ul class="chips"><li>PyTorch</li><li>Transformer</li><li>Fine-tuning</li></ul>
+            <a class="more" href="https://github.com/moimoi05/ENGLISH-VIETNAMESE-TRANSLATION-FOR-MEDICAL-PURPOSES" data-en="View source">Xem mã nguồn</a>
           </div>
         </article>
-
-        <!-- 03 Smart Schedule -->
-        <article class="card">
-          <header class="card-head">
-            <span class="card-num">03</span>
-            <div>
-              <p class="card-kicker" data-en="In development / OCR for timetables">Đang phát triển / OCR thời khoá biểu</p>
-              <h3>Smart Schedule</h3>
-            </div>
-          </header>
-          <div class="card-desc">
-            <p data-en="Turns a screenshot of a university timetable into recurring calendar events: OpenCV splits the table, RapidOCR reads each cell, a parser understands the UET format, and you review everything before it touches the calendar. An LLM assistant with tool calling is the next phase.">Biến ảnh chụp thời khoá biểu thành lịch lặp: OpenCV tách bảng, RapidOCR đọc từng ô, parser hiểu định dạng của UET, và bạn duyệt lại trước khi ghi vào lịch. Trợ lý LLM dùng tool calling là giai đoạn tiếp theo.</p>
-            <ul class="chips"><li>OpenCV</li><li>RapidOCR</li><li>FastAPI</li><li>Next.js</li><li>PostgreSQL</li><li>Dramatiq</li></ul>
-          </div>
-          <div class="preview preview-flow">
-            <div class="preview-bar"><span data-en="OCR import pipeline">Luồng nhập bằng OCR</span><span data-en="Architecture diagram">Sơ đồ kiến trúc</span></div>
-            <ol class="flow flow-5">
-              <li><b data-en="Upload">Tải ảnh</b><span data-en="Timetable screenshot">Ảnh thời khoá biểu</span></li>
-              <li><b data-en="Table split">Tách bảng</b><span>OpenCV</span></li>
-              <li class="is-ai"><b>OCR</b><span data-en="RapidOCR on each cell">RapidOCR từng ô</span></li>
-              <li><b data-en="Review">Duyệt</b><span data-en="You fix and confirm">Bạn sửa và xác nhận</span></li>
-              <li><b data-en="Calendar">Lịch</b><span data-en="Recurring events">Sự kiện lặp theo tuần</span></li>
-            </ol>
+        <article class="study reveal live" aria-labelledby="s-bus">
+          <div class="study-visual"><div class="shot"><img src="assets/school-bus.jpg" alt="Camera nhận diện học sinh và danh sách trạng thái lên xe" data-en-alt="Camera recognising a student next to a boarding status list" width="1400" height="706" loading="lazy"><span class="scan" aria-hidden="true"></span></div></div>
+          <div class="study-text">
+            <p class="area" data-en="Computer vision">Thị giác máy tính</p>
+            <h3 id="s-bus" data-en="Student recognition on school buses">Nhận diện học sinh trên xe đưa đón</h3>
+            <p data-en="YOLOv8 detects people, MTCNN and InceptionResnetV1 recognise faces, and boarding lists are sent to the school website.">YOLOv8 phát hiện người, MTCNN và InceptionResnetV1 nhận diện khuôn mặt; danh sách lên xuống xe được đẩy về website nhà trường.</p>
+            <ul class="chips"><li>YOLOv8</li><li>FaceNet</li><li>PyTorch</li></ul>
+            <a class="more" href="https://github.com/thangtrandoan/thptht_AI" data-en="View source">Xem mã nguồn</a>
           </div>
         </article>
-
-        <!-- 04 GUU&T -->
-        <article class="card">
-          <header class="card-head">
-            <span class="card-num">04</span>
-            <div>
-              <p class="card-kicker">Client website / Interior architecture</p>
-              <h3>GUU&amp;T Design</h3>
-            </div>
-            <a class="pill" href="https://www.guut.com.vn" data-en="Visit website <span aria-hidden='true'>↗</span>">Xem website <span aria-hidden="true">↗</span></a>
-          </header>
-          <div class="card-desc">
-            <p data-en="Brand website for the GUU&amp;T interior company. I designed and launched it end to end, with automated weekly backups of production data.">Website thương hiệu cho công ty nội thất GUU&amp;T, tôi thiết kế và đưa lên thị trường từ đầu tới cuối, kèm backup dữ liệu production tự động hằng tuần.</p>
-            <ul class="chips"><li>Company website</li><li>Interior design</li><li>Live</li></ul>
-          </div>
-          <div class="preview preview-shots">
-            <img src="assets/guut-4.jpg" alt="Mục dịch vụ chính trên guut.com.vn" data-en-alt="Main services on guut.com.vn" width="1200" height="750" loading="lazy">
-            <img src="assets/guut-3.jpg" alt="Mục giới thiệu thương hiệu trên guut.com.vn" data-en-alt="Brand introduction on guut.com.vn" width="1200" height="750" loading="lazy">
-            <img class="shot-big" src="assets/guut-1.jpg" alt="Trang chủ guut.com.vn với ảnh công trình" data-en-alt="guut.com.vn home page with project photography" width="1200" height="750" loading="lazy">
+        <article class="study reveal live" aria-labelledby="s-senti">
+          <div class="study-visual"><div class="bars" aria-hidden="true"><i style="--h:0.92;--d:0"></i><i style="--h:0.34;--d:1"></i><i style="--h:0.2;--d:2"></i><i style="--h:0.62;--d:3"></i><i style="--h:0.14;--d:4"></i><i style="--h:0.48;--d:5"></i><i style="--h:0.27;--d:6"></i><i style="--h:0.74;--d:7"></i><i style="--h:0.11;--d:8"></i><i style="--h:0.4;--d:9"></i><span class="threshold"></span></div></div>
+          <div class="study-text">
+            <p class="area" data-en="Natural language processing">Xử lý ngôn ngữ tự nhiên</p>
+            <h3 id="s-senti" data-en="Vietnamese topic and sentiment classification">Phân loại chủ đề và cảm xúc tiếng Việt</h3>
+            <p data-en="PhoBERT trained on about 20 GB of text, with decision-threshold tuning to handle label imbalance.">Huấn luyện PhoBERT trên khoảng 20 GB văn bản; tối ưu ngưỡng phân loại để xử lý mất cân bằng nhãn.</p>
+            <ul class="chips"><li>PhoBERT</li><li>Threshold tuning</li></ul>
+            <a class="more" href="https://github.com/Hongphuc05/demo-web" data-en="View source">Xem mã nguồn</a>
           </div>
         </article>
-
-        <!-- 05 3ds Max -->
-        <article class="card">
-          <header class="card-head">
-            <span class="card-num">05</span>
-            <div>
-              <p class="card-kicker" data-en="Commercial plugin / Desktop integration">Plugin thương mại / Desktop integration</p>
-              <h3>3ds Max Extension</h3>
-            </div>
-            <a class="pill" href="https://github.com/Hongphuc05/3d-max" data-en="Source code <span aria-hidden='true'>↗</span>">Mã nguồn <span aria-hidden="true">↗</span></a>
-          </header>
-          <div class="card-desc">
-            <p data-en="Brings a web furniture library straight into 3ds Max 2022: a C#/.NET + WebView2 host, a JavaScript ↔ MAXScript bridge with a two-sided allowlist and origin checks, packaged as one installer.">Đưa thư viện nội thất trên web vào thẳng 3ds Max 2022: host C#/.NET + WebView2, bridge JavaScript ↔ MAXScript có allowlist hai phía và kiểm origin, đóng gói thành một file cài đặt.</p>
-            <ul class="chips"><li>C# / .NET 4.8</li><li>WebView2</li><li>MAXScript</li><li>Installer</li></ul>
+        <article class="study reveal live" aria-labelledby="s-det">
+          <div class="study-visual"><svg viewBox="0 0 320 200" aria-hidden="true"><path class="d-scene" d="M0 164H320M30 164V96h44v68M92 164c0-30 8-46 20-46s20 16 20 46M112 100a13 13 0 1 0 .1 0M168 150h96l-14-30h-58l-24 30ZM190 164a12 12 0 1 0 .1 0M244 164a12 12 0 1 0 .1 0"/>
+<g class="d-box" style="--i:0"><rect x="88" y="94" width="48" height="76" pathLength="100"/><text x="88" y="88">person</text></g>
+<g class="d-box b2" style="--i:1"><rect x="162" y="114" width="108" height="64" pathLength="100"/><text x="162" y="108">car</text></g>
+<g class="d-box b3" style="--i:2"><rect x="26" y="90" width="52" height="80" pathLength="100"/><text x="26" y="84">door</text></g></svg></div>
+          <div class="study-text">
+            <p class="area" data-en="Computer vision">Thị giác máy tính</p>
+            <h3 id="s-det" data-en="Object detection">Phát hiện đối tượng</h3>
+            <p data-en="A YOLOv3-based detector with a fine-tuned ConvNeXt backbone, trained on two large datasets.">Kiến trúc dựa trên YOLOv3 với backbone ConvNeXt được fine-tune, huấn luyện trên hai bộ dữ liệu lớn.</p>
+            <ul class="chips"><li>ConvNeXt</li><li>YOLOv3</li></ul>
+            <a class="more" href="https://github.com/Hongphuc05/object-detection" data-en="View source">Xem mã nguồn</a>
           </div>
-          <div class="preview preview-max">
-            <img src="assets/max-panel.jpg" alt="Panel Design Library với các mẫu bàn, ghế, kệ sách và nút thêm vào scene" data-en-alt="Design Library panel with desk, chair and shelf presets and add-to-scene buttons" width="480" height="760" loading="lazy">
-            <ol class="bridge">
-              <li><b>Web panel</b><span>postMessage { id, method: "design.create" }</span></li>
-              <li><b>C# host</b><span data-en="Origin check → allowlist check → .NET event">Kiểm origin → kiểm allowlist → .NET event</span></li>
-              <li><b>MAXScript</b><span data-en="Builds the object, returns { ok, result } by id">Dựng object trong scene, trả { ok, result } theo id</span></li>
-            </ol>
+        </article>
+        <article class="study reveal live study-wide" aria-labelledby="s-ocr">
+          <div class="study-visual"><div class="sheet" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i class="class"></i><i></i><i class="class"></i><i></i><i></i><i></i><i></i><i class="class"></i><i></i><i></i><i></i><i class="class"></i><i></i><i></i><i></i><i></i><i class="class"></i><i></i><i></i><span class="scan"></span></div></div>
+          <div class="study-text">
+            <p class="area" data-en="OCR, in development">OCR, đang phát triển</p>
+            <h3 id="s-ocr" data-en="Smart Schedule">Smart Schedule</h3>
+            <p data-en="Turns timetable screenshots into calendars: OpenCV table splitting, RapidOCR reading, user review before saving.">Chuyển ảnh thời khoá biểu thành lịch: tách bảng bằng OpenCV, đọc bằng RapidOCR, người dùng duyệt trước khi lưu.</p>
+            <ul class="chips"><li>OpenCV</li><li>RapidOCR</li><li>FastAPI</li><li>Next.js</li></ul>
+            
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="kinh-nghiem" aria-labelledby="h-exp">
+    <div class="wrap">
+      <header class="head"><h2 id="h-exp" class="framed reveal" data-en="Experience and education">Kinh nghiệm và học vấn</h2></header>
+      <ol class="timeline"><li class="reveal"><p class="when" data-en="Feb 2026 – present">02/2026 – nay</p><div><h3 data-en="Data Engineer">Kỹ sư dữ liệu</h3><p class="org" data-en="Thehegeo Co., Hanoi Department of Science and Technology">Công ty TNHH Thehegeo, Sở KH&amp;CN Hà Nội</p><p data-en="Designed an event-driven lakehouse (Iceberg, Airflow, MinIO) for financial filings and invoices; built a NebulaGraph company network for risk detection.">Thiết kế Data Lakehouse hướng sự kiện (Iceberg, Airflow, MinIO) cho báo cáo tài chính và hoá đơn; xây đồ thị quan hệ doanh nghiệp trên NebulaGraph để phát hiện rủi ro.</p></div></li><li class="reveal"><p class="when" data-en="Dec 2025 – Jul 2026">12/2025 – 07/2026</p><div><h3 data-en="AI Team Lead and Developer">Trưởng nhóm AI và lập trình viên</h3><p class="org" data-en="GUU&amp;T Interiors">Công ty Nội thất GUU&amp;T</p><p data-en="Led a team building AI agents that manage architects' workflows; developed and launched the company website.">Dẫn dắt nhóm xây dựng các AI agent quản lý quy trình làm việc của kiến trúc sư; phát triển và triển khai website công ty.</p></div></li><li class="reveal"><p class="when" data-en="Sep 2025 – Jun 2026">09/2025 – 06/2026</p><div><h3 data-en="Software Engineering Intern">Thực tập sinh phần mềm</h3><p class="org" data-en="Equipment Department, 108 Military Central Hospital">Khoa Trang bị, Bệnh viện TWQĐ 108</p><p data-en="Developed the medical supply management system against internal APIs and databases.">Phát triển hệ thống quản lý vật tư y tế, làm việc với API và cơ sở dữ liệu nội bộ.</p></div></li><li class="reveal"><p class="when" data-en="Aug 2023 – Feb 2027">08/2023 – 02/2027</p><div><h3 data-en="B.Sc. in Artificial Intelligence">Cử nhân Trí tuệ nhân tạo</h3><p class="org" data-en="VNU University of Engineering and Technology">Trường Đại học Công nghệ, ĐHQG Hà Nội</p><p data-en="GPA 3.2. Top 10% finalist, NAVER Vietnam AI Hackathon 2025; consolation prize, UET Makathon.">GPA 3,2. Chung kết top 10% NAVER Vietnam AI Hackathon 2025; giải khuyến khích UET Makathon.</p></div></li></ol>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="ky-nang" aria-labelledby="h-skills">
+    <div class="wrap">
+      <header class="head"><h2 id="h-skills" class="framed reveal" data-en="Skills">Kỹ năng</h2></header>
+      <div class="skills"><div class="skill reveal ai"><h3 data-en="Machine Learning">Machine Learning</h3><ul class="chips"><li>Python</li><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>Hugging Face</li></ul></div><div class="skill reveal ai"><h3 data-en="Computer Vision">Thị giác máy tính</h3><ul class="chips"><li>DINOv2</li><li>YOLOv8</li><li>ConvNeXt</li><li>FaceNet</li><li>OpenCV</li><li>RapidOCR</li></ul></div><div class="skill reveal ai"><h3 data-en="NLP and LLM">NLP và LLM</h3><ul class="chips"><li>Transformer</li><li>PhoBERT</li><li>Claude API</li><li>Tool calling</li><li>AI agents</li></ul></div><div class="skill reveal "><h3 data-en="Backend and operations">Backend và vận hành</h3><ul class="chips"><li>FastAPI</li><li>Go</li><li>Spring Boot</li><li>Celery</li><li>Redis</li><li>PostgreSQL</li><li>Docker</li><li>GitHub Actions</li></ul></div><div class="skill reveal "><h3 data-en="Data engineering">Kỹ thuật dữ liệu</h3><ul class="chips"><li>Airflow</li><li>Iceberg</li><li>Trino</li><li>MinIO</li><li>NebulaGraph</li></ul></div><div class="skill reveal "><h3 data-en="Frontend">Frontend</h3><ul class="chips"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li></ul></div></div>
     </div>
   </section>
 </main>
 
-<footer class="footer" id="lien-he">
+<footer class="contact" id="lien-he">
   <div class="wrap">
-    <p class="eyebrow"><span class="dot"></span><span data-en="Looking for an AI Engineer role">Đang tìm vị trí AI Engineer</span></p>
-    <h2 class="mega mega-silver" data-en="Let's build<br>something?">Cùng xây<br>gì đó?</h2>
+    <h2 class="framed reveal" data-en="Let's talk about working together">Trao đổi về cơ hội hợp tác</h2>
+    <p class="contact-lead" data-en="I am looking for an AI Engineer role where models ship into real products.">Tôi đang tìm vị trí AI Engineer, nơi mô hình được đưa vào sản phẩm thật.</p>
     <p class="mail"><a href="mailto:hongphucnguyentrong@gmail.com">hongphucnguyentrong@gmail.com</a></p>
-    <ul class="foot-links">
+    <ul class="contact-list">
       <li><a href="tel:0943914498">0943 914 498</a></li>
-      <li><a href="https://github.com/Hongphuc05">GitHub ↗</a></li>
-      <li><a href="Hongphuc_cv.pdf" download data-en="CV (PDF, Vietnamese) ↗">CV (PDF) ↗</a></li>
+      <li><a href="https://github.com/Hongphuc05">github.com/Hongphuc05</a></li>
+      <li><a href="Hongphuc_cv.pdf" download data-en="CV (PDF, Vietnamese)">CV (PDF)</a></li>
     </ul>
-    <p class="fine"><span>Hồng Phúc © 2026</span><a href="#top" data-en="Back to top ↑">Về đầu trang ↑</a></p>
+    <p class="fine">© 2026 Nguyễn Trọng Hồng Phúc</p>
   </div>
 </footer>
 
-<button class="motion-toggle" type="button" hidden data-en="Pause motion">Tạm dừng chuyển động</button>
+<button class="motion-toggle" type="button" hidden>Tạm dừng chuyển động</button>
 </body>
 </html>
