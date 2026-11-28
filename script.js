@@ -186,7 +186,7 @@ function drawNet() {
       if (d < 130) { ctx.globalAlpha = .16 * (1 - d / 130); ctx.beginPath(); ctx.moveTo(a.x * w, a.y * h); ctx.lineTo(points[j].x * w, points[j].y * h); ctx.stroke(); }
     }
     const m = Math.hypot(a.x * w - mouse.x, a.y * h - mouse.y);
-    if (m < 190) { ctx.globalAlpha = 1 - m / 190; ctx.strokeStyle = '#FF4D14'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(a.x * w, a.y * h); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); ctx.strokeStyle = color; ctx.lineWidth = 1; }
+    if (m < 190) { ctx.globalAlpha = 1 - m / 190; ctx.strokeStyle = '#2F8AF0'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(a.x * w, a.y * h); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); ctx.strokeStyle = color; ctx.lineWidth = 1; }
   }
 }
 function netLoop() {
